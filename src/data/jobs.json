@@ -1,6 +1,77 @@
 {
-  "generatedAt": "2026-11-30T05:27:45.344Z",
+  "generatedAt": "2026-11-30T23:02:10.733Z",
   "jobs": [
+    {
+      "id": "job_dfe472",
+      "slug": "product-manager-platform-engineering-inmobi-bengaluru-dfe472",
+      "title": "Product Manager - Platform Engineering",
+      "company": {
+        "id": "inmobi",
+        "name": "InMobi",
+        "logo": null,
+        "domain": "inmobi.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 6,
+      "experienceMax": null,
+      "domain": [
+        "AI",
+        "Consumer",
+        "Ecommerce"
+      ],
+      "skills": [
+        "Product Strategy",
+        "Experimentation",
+        "User Research",
+        "API",
+        "Platform",
+        "Data",
+        "Machine Learning",
+        "Mobile",
+        "Onboarding",
+        "Marketplace"
+      ],
+      "tags": [
+        "AI",
+        "Consumer",
+        "Ecommerce",
+        "Senior Product Manager",
+        "Onsite",
+        "Product Strategy",
+        "Experimentation",
+        "User Research"
+      ],
+      "description": "InMobi (Corporate)\n\nInMobi Group is a global technology company shaping the future of agentic commerce and advertising. Through its ecosystem of businesses — including InMobi Advertising and flagship consumer platform Glance — InMobi leverages data, machine learning, and generative AI to help brands reach audiences more precisely and consumers discover products more intuitively. Glance, which is pioneering new models of agentic commerce, is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd.\n\nInMobi Advertising\n\nInMobi Advertising, part of global technology company InMobi, is an agentic advertising platform helping brands and merchants achieve their business outcomes. Through its proprietary intelligence, AI-led solutions, and vast consumer reach — including flagship consumer platform Glance — InMobi Advertising delivers the omnichannel performance defining what's next in advertising and commerce. Glance is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd. To learn more, visit advertising.inmobi.com.\n\nGlance\n\nGlance is an intelligent shopping agent, redefining the commerce experience. Powered by proprietary agentic intelligence and generative AI, Glance delivers a hyper-personalized consumer experience across mobile and TV — shaping the new era of shopping. Glance is operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of global technology leader InMobi, and is backed by",
+      "responsibilities": [
+        "Faster and more reliable model onboarding, validation, promotion, and rollback.",
+        "Improved training-serving parity, feature/data quality visibility, lineage, and drift monitoring.",
+        "Increased adoption and reuse of standard training, serving, and platform workflows.",
+        "Fewer fragmented or independent workflows and less manual operational preparation.",
+        "Better GPU / accelerator utilization through workload discovery, migration, right-sizing, and cost visibility.",
+        "Improved model, data, infrastructure, and operational health, including lower incident recurrence and faster recovery.",
+        "Stronger developer-customer satisfaction, onboarding experience, workflow completion, and support-ticket reduction.",
+        "Clear evidence of platform leverage through reuse of shared capabilities and measurable business or engineering outcomes.",
+        "The measurement approach should combine adoption, customer value, quality, reliability, efficiency, and cost signals. Example measures include model onboarding and deployment lead time; percentage of critical models using the standard lifecycle; workflow completion and platform adoption; training-serving parity and feature-quality coverage; GPU useful utilization and cost per training run or endpoint; model/data incident frequency and recovery time; developer satisfaction; and reduction in manual steps and one-off work.",
+        "What is expected out of you?",
+        "6+ years of experience building and scaling ML and data products, and experience with owning the vision, strategy, roadmap, and execution of an ML or data platform product.",
+        "Strong understanding of data and ML workflows from experimentation through production operation."
+      ],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Greenhouse · InMobi",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8420110",
+      "postedAt": "2026-11-30",
+      "firstSeenAt": "2026-11-30",
+      "lastSeenAt": "2026-11-30",
+      "status": "Active"
+    },
     {
       "id": "job_156cef",
       "slug": "product-manager-cadila-pharmaceuticals-ahmedabad-156cef",
@@ -4205,8 +4276,8 @@
     },
     {
       "id": "job_e4b67d",
-      "slug": "product-management-international-expansion-paytm-delhi-ncr-e4b67d",
-      "title": "Product Management- International Expansion.",
+      "slug": "product-management-international-expansion-experience-4-9-yrs-paytm-delhi-ncr-e4b67d",
+      "title": "Product Management- International Expansion (Experience 4-9 yrs)",
       "company": {
         "id": "paytm",
         "name": "Paytm",
@@ -4243,7 +4314,7 @@
         "Onboarding",
         "Demand"
       ],
-      "description": "About Paytm: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. Role Overview: We are looking for a Senior Product Manager to own and scale Paytm's International Expansion charter. This role requires deep hands-on experience in payment products across acquiring, gateways, banking and card scheme",
+      "description": "About Paytm: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. Role Overview: We are looking for a Product Manager to own and scale Paytm's International Expansion charter. This role requires deep hands-on experience in payment products across acquiring, gateways, banking and card scheme integrations,",
       "responsibilities": [],
       "requirements": [],
       "preferred": [],
@@ -32056,7 +32127,7 @@
         "id": "meesho",
         "name": "Meesho",
         "logo": null,
-        "domain": "meesho.com"
+        "domain": "meesho.io"
       },
       "location": {
         "city": "Bengaluru",
@@ -32068,9 +32139,8 @@
       "experienceMin": 6,
       "experienceMax": 9,
       "domain": [
-        "Ecommerce",
-        "Consumer",
-        "Fintech"
+        "Fintech",
+        "Ecommerce"
       ],
       "skills": [
         "User Research",
@@ -32082,16 +32152,16 @@
         "Supply"
       ],
       "tags": [
-        "Ecommerce",
-        "Consumer",
         "Fintech",
+        "Ecommerce",
         "Senior Product Manager",
         "Onsite",
         "User Research",
         "Growth",
-        "Pricing"
+        "Pricing",
+        "Data"
       ],
-      "description": "About the role You will own critical retailer-commerce journeys on Kirana Club, from product discovery and decision-making to checkout and repeat purchase. Your first and most important mandate will be to improve retailer activation—moving retailers from their first to fourth delivered order. This is an ambiguous, cross-functional problem spanning product experience, assortment, pricing, trust, fulfilment and user behaviour. You will be expected to identify where the real constraint lies, determine what product should solve, and build solutions that materially improve the business outcome.",
+      "description": "About The Role You will own critical retailer-commerce journeys on Kirana Club, from product discovery and decision-making to checkout and repeat purchase. Your first and most important mandate will be to improve retailer activation—moving retailers from their first to fourth delivered order. This is an ambiguous, cross-functional problem spanning product experience, assortment, pricing, trust, fulfilment and user behaviour. You will be expected to identify where the real constraint lies, determine what product should solve, and build solutions that materially improve the business outcome.",
       "responsibilities": [
         "You will own critical retailer-commerce journeys on Kirana Club, from product discovery and decision-making to checkout and repeat purchase. Your first and most important mandate will be to improve retailer activation—moving retailers from their first to fourth delivered order. This is an ambiguous, cross-functional problem spanning product experience, assortment, pricing, trust, fulfilment and user behaviour. You will be expected to identify where the real constraint lies, determine what product should solve, and build solutions that materially improve the business outcome.",
         "Own the product roadmap for retailer activation, with an immediate focus on first-order conversion and progression from the first to fourth delivered order.",
@@ -32112,8 +32182,8 @@
       ],
       "preferred": [],
       "salary": null,
-      "source": "Lever · Meesho",
-      "applyUrl": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+      "source": "LinkedIn",
+      "applyUrl": "https://in.linkedin.com/jobs/view/kirana-club-product-manager-ii-commerce-at-meesho-4495531601",
       "postedAt": "2026-11-18",
       "firstSeenAt": "2026-11-26",
       "lastSeenAt": "2026-11-30",
@@ -34149,6 +34219,77 @@
       "applyUrl": "https://www.naukri.com/job-listings-product-manager-dermatology-wockhardt-mumbai-2-to-8-years-181126023543",
       "postedAt": "2026-11-18",
       "firstSeenAt": "2026-11-19",
+      "lastSeenAt": "2026-11-30",
+      "status": "Active"
+    },
+    {
+      "id": "job_c41b5c",
+      "slug": "product-manager-ii-commerce-kirana-club-meesho-bengaluru-c41b5c",
+      "title": "Product Manager II - Commerce (Kirana Club)",
+      "company": {
+        "id": "meesho",
+        "name": "Meesho",
+        "logo": null,
+        "domain": "meesho.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 6,
+      "experienceMax": 9,
+      "domain": [
+        "Ecommerce",
+        "Consumer",
+        "Fintech"
+      ],
+      "skills": [
+        "User Research",
+        "Growth",
+        "Pricing",
+        "Data",
+        "Retention",
+        "Marketplace",
+        "Supply"
+      ],
+      "tags": [
+        "Ecommerce",
+        "Consumer",
+        "Fintech",
+        "Senior Product Manager",
+        "Onsite",
+        "User Research",
+        "Growth",
+        "Pricing"
+      ],
+      "description": "About the role You will own critical retailer-commerce journeys on Kirana Club, from product discovery and decision-making to checkout and repeat purchase. Your first and most important mandate will be to improve retailer activation—moving retailers from their first to fourth delivered order. This is an ambiguous, cross-functional problem spanning product experience, assortment, pricing, trust, fulfilment and user behaviour. You will be expected to identify where the real constraint lies, determine what product should solve, and build solutions that materially improve the business outcome.",
+      "responsibilities": [
+        "You will own critical retailer-commerce journeys on Kirana Club, from product discovery and decision-making to checkout and repeat purchase. Your first and most important mandate will be to improve retailer activation—moving retailers from their first to fourth delivered order. This is an ambiguous, cross-functional problem spanning product experience, assortment, pricing, trust, fulfilment and user behaviour. You will be expected to identify where the real constraint lies, determine what product should solve, and build solutions that materially improve the business outcome.",
+        "Own the product roadmap for retailer activation, with an immediate focus on first-order conversion and progression from the first to fourth delivered order.",
+        "Diagnose funnel and behavioural problems through data, user research and market visits rather than starting with predetermined features.",
+        "Build and test solutions across discovery, product comprehension, cart, checkout, assisted buying, post-order and repeat journeys.",
+        "Work closely with Growth, Design, Engineering, Data, Supply and Fulfilment, while distinguishing product problems from pricing, assortment and operational problems.",
+        "Define success metrics, make clear product trade-offs and measure impact on delivered orders and repeat behaviour—not only clicks or feature adoption.",
+        "Build scalable product systems rather than relying primarily on notifications, discounts or manual interventions."
+      ],
+      "requirements": [
+        "6–9 years of total experience, including at least 4–6 years in product management, preferably in consumer commerce, marketplaces, fintech, quick commerce or another transactional product.",
+        "Has independently owned a meaningful conversion, activation, retention, monetisation or transactional-funnel metric.",
+        "Strong first-principles problem solver who can structure an ambiguous problem before jumping to solutions.",
+        "Comfortable combining behavioural data, qualitative research and commercial understanding.",
+        "Has built or materially improved a zero-to-one consumer journey, not only optimised an established feature backlog.",
+        "Strong execution in a resource-constrained environment and comfortable working directly with business and operating teams.",
+        "AI-native in research, analysis, prototyping and day-to-day product execution."
+      ],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Meesho",
+      "applyUrl": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+      "postedAt": "2026-11-18",
+      "firstSeenAt": "2026-11-30",
       "lastSeenAt": "2026-11-30",
       "status": "Active"
     },
@@ -42010,6 +42151,64 @@
       "applyUrl": "https://jobs.lever.co/paytm/364ccee8-163f-4950-8ff5-3181a9345809",
       "postedAt": "2026-11-16",
       "firstSeenAt": "2026-11-16",
+      "lastSeenAt": "2026-11-30",
+      "status": "Active"
+    },
+    {
+      "id": "job_9d3357",
+      "slug": "product-management-upi-growth-paytm-delhi-ncr-9d3357",
+      "title": "Product Management - UPI Growth",
+      "company": {
+        "id": "paytm",
+        "name": "Paytm",
+        "logo": null,
+        "domain": "paytm.com"
+      },
+      "location": {
+        "city": "Delhi NCR",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Product Manager",
+      "experienceMin": 3,
+      "experienceMax": 5,
+      "domain": [
+        "Fintech",
+        "Consumer",
+        "Enterprise"
+      ],
+      "skills": [
+        "Product Strategy",
+        "A/B Testing",
+        "Experimentation",
+        "SQL",
+        "Analytics",
+        "Go-to-Market",
+        "Growth",
+        "API",
+        "Platform",
+        "Data"
+      ],
+      "tags": [
+        "Fintech",
+        "Consumer",
+        "Enterprise",
+        "Product Manager",
+        "Onsite",
+        "Product Strategy",
+        "A/B Testing",
+        "Experimentation"
+      ],
+      "description": "About Paytm: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. About the Role: UPI is the backbone of India's digital payments revolution — and Paytm is one of its largest participants, processing hundreds of millions of transactions every month. We are looking for a Product Manager to join our User",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Paytm",
+      "applyUrl": "https://jobs.lever.co/paytm/364ccee8-163f-4950-8ff5-3181a9345809",
+      "postedAt": "2026-11-16",
+      "firstSeenAt": "2026-11-30",
       "lastSeenAt": "2026-11-30",
       "status": "Active"
     },
@@ -131629,8 +131828,8 @@
       "companySize": "1000-5000",
       "description": "InMobi is a adtech company hiring product managers in India.",
       "locations": [
-        "India",
-        "Bengaluru"
+        "Bengaluru",
+        "India"
       ]
     },
     {
