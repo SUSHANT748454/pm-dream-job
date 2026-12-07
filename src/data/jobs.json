@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:05:41.481Z",
+  "generatedAt": "2026-12-07T23:29:06.512Z",
   "jobs": [
     {
       "id": "job_84cbd3",
@@ -181,6 +181,63 @@
       "salary": null,
       "source": "LinkedIn",
       "applyUrl": "https://in.linkedin.com/jobs/view/group-product-manager-ads-monetisation-at-nykaa-4498411149",
+      "postedAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "lastSeenAt": "2026-12-07",
+      "status": "Active"
+    },
+    {
+      "id": "job_fc4f80",
+      "slug": "group-product-manager-ctv-inmobi-bengaluru-fc4f80",
+      "title": "Group Product Manager, CTV",
+      "company": {
+        "id": "inmobi",
+        "name": "InMobi",
+        "logo": null,
+        "domain": "inmobi.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Group Product Manager",
+      "experienceMin": 7,
+      "experienceMax": null,
+      "domain": [
+        "AI",
+        "Consumer"
+      ],
+      "skills": [
+        "Product Strategy",
+        "Experimentation",
+        "SQL",
+        "User Research",
+        "Growth",
+        "Pricing",
+        "API",
+        "Platform",
+        "Data",
+        "Machine Learning"
+      ],
+      "tags": [
+        "AI",
+        "Consumer",
+        "Group Product Manager",
+        "Onsite",
+        "Product Strategy",
+        "Experimentation",
+        "SQL",
+        "User Research"
+      ],
+      "description": "InMobi (Corporate)\n\nInMobi Group is a global technology company shaping the future of agentic commerce and advertising. Through its ecosystem of businesses — including InMobi Advertising and flagship consumer platform Glance — InMobi leverages data, machine learning, and generative AI to help brands reach audiences more precisely and consumers discover products more intuitively. Glance, which is pioneering new models of agentic commerce, is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd.\n\nInMobi Advertising\n\nInMobi Advertising, part of global technology company InMobi, is an agentic advertising platform helping brands and merchants achieve their business outcomes. Through its proprietary intelligence, AI-led solutions, and vast consumer reach — including flagship consumer platform Glance — InMobi Advertising delivers the omnichannel performance defining what's next in advertising and commerce. Glance is owned and operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of InMobi Pte. Ltd. To learn more, visit advertising.inmobi.com.\n\nGlance\n\nGlance is an intelligent shopping agent, redefining the commerce experience. Powered by proprietary agentic intelligence and generative AI, Glance delivers a hyper-personalized consumer experience across mobile and TV — shaping the new era of shopping. Glance is operated by Glance InMobi Pte. Ltd., a non-consolidated subsidiary of global technology leader InMobi, and is backed by",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Greenhouse · InMobi",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8441685",
       "postedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07",
       "lastSeenAt": "2026-12-07",
@@ -624,6 +681,73 @@
       "salary": null,
       "source": "LinkedIn",
       "applyUrl": "https://in.linkedin.com/jobs/view/product-manager-%E2%80%93-ai-training-project-%24100-hour-at-codefeast-4498081749",
+      "postedAt": "2026-12-07",
+      "firstSeenAt": "2026-12-07",
+      "lastSeenAt": "2026-12-07",
+      "status": "Active"
+    },
+    {
+      "id": "job_2b5ae8",
+      "slug": "senior-product-manager-coinbase-remote-2b5ae8",
+      "title": "Senior Product Manager",
+      "company": {
+        "id": "coinbase",
+        "name": "Coinbase",
+        "logo": null,
+        "domain": "coinbase.com"
+      },
+      "location": {
+        "city": "Remote",
+        "country": "India"
+      },
+      "workMode": "Remote",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 8,
+      "experienceMax": null,
+      "domain": [
+        "Fintech",
+        "Consumer",
+        "AI"
+      ],
+      "skills": [
+        "Product Strategy",
+        "Go-to-Market",
+        "Data",
+        "Payments",
+        "Onboarding",
+        "Compliance"
+      ],
+      "tags": [
+        "Fintech",
+        "Consumer",
+        "AI",
+        "Senior Product Manager",
+        "Remote",
+        "Product Strategy",
+        "Go-to-Market",
+        "Data"
+      ],
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\nThe International team brings Coinbase's products to customers outside the US. India is one of our most strategically important markets: we operate as an FIU-registered exchange offering rupee deposits and withdrawals, local INR order books, and a full suite of spot and derivatives products. As Senior Product Manager, India, you will own the product strategy and roadmap for Coinbase India end to end, leading a dedicated cross-functional pod to make Coinbase the exchange where India trades.",
+      "responsibilities": [
+        "Own the India product strategy, multi-year roadmap and business outcomes across trading volume, revenue and active traders.",
+        "Lead a cross-functional pod across Engineering, Design, Data, Legal, Compliance, Finance, Marketing and Sales, from problem definition through launch and scale.",
+        "Build India-first products across spot, derivatives, fiat on and off ramps (IMPS, UPI) and onboarding, localising global Coinbase products for Indian traders.",
+        "Drive order book liquidity and payments reliability with market makers and banking partners.",
+        "Partner with Legal, Compliance, Tax and Policy to ship products that meet India's regulatory, AML and tax requirements.",
+        "Shape go-to-market with Marketing and Sales, including partnerships, trading competitions and events.",
+        "Communicate strategy, progress and trade-offs clearly to senior leadership.",
+        "Required Skills and Experience:",
+        "8+ years of product management experience, including ownership of a consumer fintech, trading, payments or crypto product at scale.",
+        "Track record of owning a product line or business end to end with measurable commercial impact.",
+        "Deep understanding of the Indian market: retail and active traders, payment rails (UPI, IMPS), and the regulatory and tax environment for financial products.",
+        "Experience shipping regulated financial products with legal, compliance and banking partners."
+      ],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Greenhouse · Coinbase",
+      "applyUrl": "https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953",
       "postedAt": "2026-12-07",
       "firstSeenAt": "2026-12-07",
       "lastSeenAt": "2026-12-07",
@@ -134444,8 +134568,8 @@
     },
     {
       "id": "job_778510",
-      "slug": "product-management-lending-product-experience-5-12-yrs-paytm-delhi-ncr-778510",
-      "title": "Product Management - Lending Product | Experience : 5 -12 yrs",
+      "slug": "product-management-lending-product-cir-experience-5-12-yrs-paytm-delhi-ncr-778510",
+      "title": "Product Management - Lending Product (CIR) | Experience : 5 -12 yrs",
       "company": {
         "id": "paytm",
         "name": "Paytm",
@@ -134459,38 +134583,41 @@
       "workMode": "Onsite",
       "employmentType": "Full Time",
       "experienceLevel": "Senior Product Manager",
-      "experienceMin": 5,
-      "experienceMax": 12,
+      "experienceMin": 6,
+      "experienceMax": 10,
       "domain": [
         "Fintech",
         "Consumer"
       ],
       "skills": [
+        "Product Strategy",
+        "Experimentation",
+        "Growth",
+        "Monetization",
+        "API",
         "Platform",
         "Data",
         "Mobile",
         "Payments",
-        "Stakeholder Management",
-        "Agile",
-        "Scrum"
+        "Retention"
       ],
       "tags": [
         "Fintech",
         "Consumer",
         "Senior Product Manager",
         "Onsite",
-        "Platform",
-        "Data",
-        "Mobile",
-        "Payments"
+        "Product Strategy",
+        "Experimentation",
+        "Growth",
+        "Monetization"
       ],
-      "description": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology. About the team: Paytm is India's leading digital payments and financial services company, driving consumers and merchants onto its platform through payment instruments like Paytm Wallet, UPI, FASTag, and Postpaid. Leveraging this scale, we offer",
+      "description": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology.  About the team: Paytm is India's leading digital payments and financial services company, driving consumers and merchants onto its platform through payment instruments like Paytm Wallet, UPI, FASTag, and Postpaid. Leveraging this scale, we offer",
       "responsibilities": [],
       "requirements": [],
       "preferred": [],
       "salary": null,
       "source": "Lever · Paytm",
-      "applyUrl": "https://jobs.lever.co/paytm/75992181-c0d0-44e7-805a-6dddfd0fe23b",
+      "applyUrl": "https://jobs.lever.co/paytm/2f6af73f-9690-4d03-acfc-5f301128712b",
       "postedAt": "2026-04-04",
       "firstSeenAt": "2026-11-13",
       "lastSeenAt": "2026-12-07",
@@ -137580,6 +137707,19 @@
       "locations": [
         "Bengaluru",
         "Chennai"
+      ]
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "logo": null,
+      "domain": "coinbase.com",
+      "website": "https://coinbase.com",
+      "industry": "Fintech",
+      "companySize": "5000+",
+      "description": "Coinbase is a fintech company hiring product managers in India.",
+      "locations": [
+        "Remote"
       ]
     },
     {
