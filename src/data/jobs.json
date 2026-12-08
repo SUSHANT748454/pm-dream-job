@@ -1,6 +1,64 @@
 {
-  "generatedAt": "2026-12-08T09:13:42.262Z",
+  "generatedAt": "2026-12-08T21:40:18.352Z",
   "jobs": [
+    {
+      "id": "job_6dbbb3",
+      "slug": "director-product-management-customer-data-platform-target-bengaluru-6dbbb3",
+      "title": "Director Product Management - Customer Data Platform",
+      "company": {
+        "id": "target",
+        "name": "Target",
+        "logo": null,
+        "domain": "target.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Director",
+      "experienceMin": 10,
+      "experienceMax": null,
+      "domain": [
+        "Ecommerce",
+        "Consumer",
+        "Enterprise"
+      ],
+      "skills": [
+        "Experimentation",
+        "Analytics",
+        "Growth",
+        "API",
+        "Platform",
+        "Data",
+        "Personalization",
+        "Agile",
+        "Scrum",
+        "OKRs"
+      ],
+      "tags": [
+        "Ecommerce",
+        "Consumer",
+        "Enterprise",
+        "Director",
+        "Onsite",
+        "Experimentation",
+        "Analytics",
+        "Growth"
+      ],
+      "description": "Director Product Management – Customer Data Platform",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Workday · Target",
+      "applyUrl": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Director-Product-Management---Customer-Data-Platform_R0000479549",
+      "postedAt": "2026-12-08",
+      "firstSeenAt": "2026-12-08",
+      "lastSeenAt": "2026-12-08",
+      "status": "Active"
+    },
     {
       "id": "job_c36ce4",
       "slug": "senior-product-manager-international-coinbase-remote-c36ce4",
@@ -12616,59 +12674,6 @@
       "status": "Active"
     },
     {
-      "id": "job_4270c8",
-      "slug": "product-management-director-employee-service-salesforce-hyderabad-4270c8",
-      "title": "Product Management Director (Employee Service)",
-      "company": {
-        "id": "salesforce",
-        "name": "Salesforce",
-        "logo": null,
-        "domain": "salesforce.com"
-      },
-      "location": {
-        "city": "Hyderabad",
-        "country": "India"
-      },
-      "workMode": "Onsite",
-      "employmentType": "Full Time",
-      "experienceLevel": "Director",
-      "experienceMin": 12,
-      "experienceMax": null,
-      "domain": [
-        "Enterprise",
-        "AI",
-        "SaaS"
-      ],
-      "skills": [
-        "Go-to-Market",
-        "API",
-        "Platform",
-        "Data",
-        "Mobile"
-      ],
-      "tags": [
-        "Enterprise",
-        "AI",
-        "SaaS",
-        "Director",
-        "Onsite",
-        "Go-to-Market",
-        "API",
-        "Platform"
-      ],
-      "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\n\nJob Category\n\nProduct\n\nJob Details",
-      "responsibilities": [],
-      "requirements": [],
-      "preferred": [],
-      "salary": null,
-      "source": "Workday · Salesforce",
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-      "postedAt": "2026-12-02",
-      "firstSeenAt": "2026-12-04",
-      "lastSeenAt": "2026-12-08",
-      "status": "Active"
-    },
-    {
       "id": "job_33f2a6",
       "slug": "product-management-director-employee-service-salesforce-india-33f2a6",
       "title": "Product Management Director (Employee Service)",
@@ -12718,6 +12723,59 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
       "postedAt": "2026-12-02",
       "firstSeenAt": "2026-12-07",
+      "lastSeenAt": "2026-12-08",
+      "status": "Active"
+    },
+    {
+      "id": "job_4270c8",
+      "slug": "product-management-director-employee-service-salesforce-hyderabad-4270c8",
+      "title": "Product Management Director (Employee Service)",
+      "company": {
+        "id": "salesforce",
+        "name": "Salesforce",
+        "logo": null,
+        "domain": "salesforce.com"
+      },
+      "location": {
+        "city": "Hyderabad",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Director",
+      "experienceMin": 12,
+      "experienceMax": null,
+      "domain": [
+        "Enterprise",
+        "AI",
+        "SaaS"
+      ],
+      "skills": [
+        "Go-to-Market",
+        "API",
+        "Platform",
+        "Data",
+        "Mobile"
+      ],
+      "tags": [
+        "Enterprise",
+        "AI",
+        "SaaS",
+        "Director",
+        "Onsite",
+        "Go-to-Market",
+        "API",
+        "Platform"
+      ],
+      "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\n\nJob Category\n\nProduct\n\nJob Details",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Workday · Salesforce",
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+      "postedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-04",
       "lastSeenAt": "2026-12-08",
       "status": "Active"
     },
@@ -22559,6 +22617,89 @@
       "applyUrl": "https://in.linkedin.com/jobs/view/product-owner-deputy-manager-at-renault-nissan-technology-business-centre-india-4495997436",
       "postedAt": "2026-11-30",
       "firstSeenAt": "2026-12-04",
+      "lastSeenAt": "2026-12-08",
+      "status": "Active"
+    },
+    {
+      "id": "job_f45c09",
+      "slug": "senior-it-manager-product-owner-ai-ops-medtronic-hyderabad-f45c09",
+      "title": "Senior IT Manager - Product Owner, AI Ops",
+      "company": {
+        "id": "medtronic",
+        "name": "Medtronic",
+        "logo": null,
+        "domain": "medtronic.com"
+      },
+      "location": {
+        "city": "Hyderabad",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Director",
+      "experienceMin": 18,
+      "experienceMax": null,
+      "domain": [
+        "Healthcare",
+        "AI",
+        "Enterprise"
+      ],
+      "skills": [
+        "SQL",
+        "Growth",
+        "API",
+        "Platform",
+        "Data",
+        "Fraud",
+        "Retention",
+        "Agile",
+        "Scrum"
+      ],
+      "tags": [
+        "Healthcare",
+        "AI",
+        "Enterprise",
+        "Director",
+        "Onsite",
+        "SQL",
+        "Growth",
+        "API"
+      ],
+      "description": "Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact.\n\nA Day in the Life\n\nThe Global IT Artificial Intelligence Operations (AIOps) organization is responsible for advancing Medtronic's enterprise AI platform capabilities that enable scalable, secure, and reliable digital solutions across the company. This role supports the Gestalt AI platform portfolio, currently focused on AIOps, and partners with platform engineering, architecture, infrastructure, cybersecurity, user experience, quality assurance, and program management teams to deliver business value through enterprise AI solutions.\n\nThis position is based in Hyderabad, India at the Medtronic Engineering & Innovation Center (MEIC).\n\nThe Product Owner is responsible for maximizing the value delivered through the Gestalt AI platform. This role defines platform strategy and roadmap priorities, manages product backlog execution, and partners with cross-functional teams to deliver secure, scalable, and production-ready AI platform capabilities. The Product Owner serves as the primary liaison between business stakeholders",
+      "responsibilities": [
+        "Own and prioritize the product backlog to align platform investments with business objectives and customer value.",
+        "Define product requirements, user stories, acceptance criteria, and release objectives for platform capabilities and enhancements.",
+        "Translate platform strategy into executable roadmaps, sprint plans, and minimum viable product (MVP) deliveries.",
+        "Lead backlog refinement, sprint planning, and release readiness activities across engineering teams.",
+        "Coordinate delivery across Architecture, Engineering, Quality Assurance, User Experience, Infrastructure, Operations, and Security teams.",
+        "Manage dependencies, mitigate delivery risks, and remove blockers impacting product execution.",
+        "Communicate roadmap priorities, progress, risks, and outcomes to platform leadership and key stakeholders.",
+        "Drive continuous improvement of product delivery processes, platform capabilities, and operational performance.",
+        "Technical Leadership:",
+        "Shape technology strategy, architecture, roadmaps, and engineering standards for the portfolio.",
+        "Provide hands-on technical leadership for complex or high-risk initiatives, including architecture and design reviews.",
+        "Guide teams in making sound technology choices across scalability, security, reliability, performance, and maintainability."
+      ],
+      "requirements": [
+        "Bachelor's degree with 18+ years of experience as a Product Owner, Technical Product Manager, or similar product leadership role supporting enterprise platforms.",
+        "Experience with Agile and Scrum product delivery methodologies.",
+        "Experience managing product backlogs, release planning, and software development lifecycles.",
+        "Experience delivering enterprise cloud-based software platforms.",
+        "Experience partnering with technical and business stakeholders in a global environment.",
+        "Experience supporting Artificial Intelligence (AI) and Large Language Model (LLM) platforms.",
+        "Knowledge of cloud platforms, Application Programming Interfaces (APIs), and platform engineering practices.",
+        "Experience with Kubernetes, container technologies, and DevOps/Continuous Integration and Continuous Delivery (CI/CD) environments.",
+        "Experience with ServiceNow, Structured Query Language (SQL), and NoSQL technologies.",
+        "Knowledge of observability and monitoring platforms such as SolarWinds and Nexthink.",
+        "Physical Job",
+        "The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position."
+      ],
+      "preferred": [],
+      "salary": null,
+      "source": "Workday · Medtronic",
+      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Senior-IT-Manager---I-O-and-AI_R75088-2",
+      "postedAt": "2026-11-30",
+      "firstSeenAt": "2026-12-08",
       "lastSeenAt": "2026-12-08",
       "status": "Active"
     },
@@ -119019,8 +119160,8 @@
       ],
       "skills": [
         "Product Strategy",
-        "Growth",
-        "Pricing",
+        "Analytics",
+        "Go-to-Market",
         "API",
         "Platform",
         "Data",
@@ -119032,42 +119173,44 @@
         "Senior Product Manager",
         "Onsite",
         "Product Strategy",
-        "Growth",
-        "Pricing",
+        "Analytics",
+        "Go-to-Market",
         "API"
       ],
-      "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\n\nWe are looking to hire a Senior Product Manager I to own the integrations and agentic ecosystem for Brandfolder, Smartsheet's Digital Asset Management platform. This is a high-growth, strategically critical product area. It covers how Brandfolder connects to the tools where marketing and creative teams work, and how AI agents find, use and govern brand content through MCP, connectors, APIs and partner integrations.\n\nYour work will determine whether Brandfolder is the trusted source of brand content for people and AI agents alike. This is an individual contributor role for a product leader with strong technical fluency, deep customer instincts and the confidence to drive a complex, cross-surface product area across multiple engineering teams and external partners.\n\nYou Will",
+      "description": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.\n\nThis is a hybrid role based in Bangalore, with three days a week in the office.\n\nWe are looking for a Senior Product Manager to own our enterprise project and portfolio management and resource management product offerings. These are mature, business-critical product areas that enterprise customers rely on every day at Smartsheet. You will balance near-term stability and customer needs against a longer-term strategic direction, working closely with engineering, design, and go-to-market teams.\n\nYou Will:",
       "responsibilities": [
-        "Own the product strategy and roadmap for Brandfolder's MCP server, connector framework, public API and integrations and make clear prioritization and sequencing decisions",
-        "Define how AI agents such as Claude, ChatGPT, Gemini and Copilot discover, retrieve, create and update brand assets, while keeping permissions, usage rights and brand governance intact",
-        "Lead the evolution of Brandfolder's integration portfolio",
-        "Define the API and agent-readiness strategy: authentication, scopes, rate limits, webhooks, tool design and developer experience for customers, partners and AI clients",
-        "Own the quality, reliability and supportability of existing integrations, and shape the migration path from legacy connectors to the new platform",
-        "Lead customer and partner discovery sessions to validate assumptions",
-        "Author crisp product briefs, requirements and technical specs that design and engineering can execute without ambiguity, from discovery through GA and post-launch",
-        "Drive cross-functional alignment across engineering, design, security, GTM, Customer Success, Support and partner teams",
-        "Define success metrics for every feature, such as integration adoption, active accounts, agent task success, API usage and work with data teams to ensure instrumentation from day one",
-        "Represent product in leadership reviews, MBRs, partner conversations and customer engagements",
-        "Contribute to packaging and pricing decisions for integrations and AI capabilities"
+        "Own the product strategy and roadmap for your area, balancing near-term stability and customer needs against longer-term strategic goals",
+        "Own the operational health and serviceability of your product, partnering with engineering and Support to prioritise defects, performance issues, and escalations",
+        "Shape and execute multi-phase initiatives, including modernisation, migration, or evolution of existing capabilities, working closely with adjacent Smartsheet product teams on dependencies and feature parity",
+        "Lead customer and user discovery with enterprise personas (such as work admins, solution builders, system administrators, and power users) to understand how the product is used in practice, identify adoption blockers, and validate decisions before they ship",
+        "Partner with Customer Success and GTM to plan communications, enablement, and change management for enterprise accounts",
+        "Work with one or more engineering squads, navigating dependencies and making clear scoping and sequencing decisions across a complex, interconnected backlog",
+        "Author clear product briefs, requirements docs, and feature specs that design and engineering can execute on without ambiguity",
+        "Define success metrics for everything you ship, including usage, adoption, and quality indicators, and partner with data and analytics teams on instrumentation and reporting",
+        "Represent your product in leadership reviews, WBRs, and customer conversations, including enterprise account engagements",
+        "Perform other duties as assigned"
       ],
       "requirements": [
-        "4+ years of product management experience delivering high-impact features in enterprise SaaS or B2B software",
-        "Experience owning platform, API, integration, connectors or developer-facing product areas, including how products work with AI models and agents is a strong plus",
-        "Experience with content, digital asset management, marketing technology or workflow products is a plus",
-        "Proven ability to navigate ambiguous, technically complex problem spaces and make clear scoping and sequencing decisions across multiple engineering teams and external partners",
-        "A working understanding of authentication and authorization (OAuth, SSO, role-based permissions), APIs and webhooks, and data security considerations for AI",
-        "Strong customer instincts: you run structured discovery, synthesize signal and turn it into well-scoped, validated decisions",
-        "A track record of excellent product briefs, requirements and specs that engineering acts on without ambiguity",
-        "Demonstrated ability to drive alignment across engineering, design, security, GTM and Customer Success, including third-party partner dependencies",
-        "A data-driven mindset: you define adoption, funnel, quality and reliability metrics before you ship and use post-launch data to guide iteration",
-        "Excellent written and verbal communication",
+        "4+ years of product management experience delivering features within enterprise SaaS or B2B software products",
+        "Strong customer instincts: you can run structured discovery, synthesise customer feedback, and turn it into well-scoped, validated product decisions",
+        "A track record of writing product briefs, requirements docs, and specs that engineering and design can act on without ambiguity",
+        "Demonstrated ability to drive cross-functional alignment across engineering, design, GTM, and Customer Success",
+        "Comfort working with engineering teams across time zones, including stakeholders in North America",
+        "A data-driven mindset: you define adoption and quality metrics before you ship and use post-launch data to guide iteration",
+        "Excellent written and verbal communication skills, including confidence presenting in leadership reviews and speaking directly with enterprise customers",
+        "Legally eligible to work in India on an ongoing basis",
+        "Fluency in English is required"
+      ],
+      "preferred": [
+        "Experience with data management, data modelling, workflow automation, platform integrations, or cross-sheet data referencing",
+        "Experience managing a mature product through sustain, deprecation, or migration phases",
+        "Familiarity with API-driven product development or working alongside platform engineering teams",
         "Get to Know Us:",
         "At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together."
       ],
-      "preferred": [],
       "salary": null,
       "source": "Greenhouse · Smartsheet",
-      "applyUrl": "https://job-boards.greenhouse.io/smartsheet/jobs/8305872",
+      "applyUrl": "https://job-boards.greenhouse.io/smartsheet/jobs/8438469",
       "postedAt": "2026-10-21",
       "firstSeenAt": "2026-10-21",
       "lastSeenAt": "2026-12-08",
@@ -129395,7 +129538,7 @@
     {
       "id": "job_4fea58",
       "slug": "sr-product-manager-target-bengaluru-4fea58",
-      "title": "Sr. Product Manager",
+      "title": "Sr Product Manager",
       "company": {
         "id": "target",
         "name": "Target",
@@ -129411,19 +129554,35 @@
       "experienceLevel": "Senior Product Manager",
       "experienceMin": 6,
       "experienceMax": null,
-      "domain": [],
-      "skills": [],
-      "tags": [
-        "Senior Product Manager",
-        "Onsite"
+      "domain": [
+        "Ecommerce",
+        "Consumer",
+        "AI"
       ],
-      "description": "Four-year degree or equivalent experience. 6+ years of product management experience or equivalent domain experience.\n\nExperience with technology and ability to facilitate communication between business and technology teams.",
+      "skills": [
+        "Product Strategy",
+        "Platform",
+        "Data",
+        "Agile",
+        "Scrum"
+      ],
+      "tags": [
+        "Ecommerce",
+        "Consumer",
+        "AI",
+        "Senior Product Manager",
+        "Onsite",
+        "Product Strategy",
+        "Platform",
+        "Data"
+      ],
+      "description": "About us: Working at Target means helping all families discover the joy of everyday life. We bring that vision to life through our values and culture. About Customer Data Platform: The Customer Data Platform (CDP) provides the enterprise foundation for transforming customer data into trusted identity, customer understanding, audiences, and actionable insights. It enables scalable, governed use of customer data across experiences and marketing channels to improve relevance, accelerate activation, and drive measurable business outcomes. Product Teams at Target are accountable for the delivery",
       "responsibilities": [],
       "requirements": [],
       "preferred": [],
       "salary": null,
-      "source": "Naukri",
-      "applyUrl": "https://www.naukri.com/job-listings-sr-product-manager-target-bengaluru-6-to-11-years-261126503307",
+      "source": "Workday · Target",
+      "applyUrl": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Product-Manager_R0000481668",
       "postedAt": "2026-09-21",
       "firstSeenAt": "2026-09-21",
       "lastSeenAt": "2026-12-08",
@@ -133097,84 +133256,6 @@
       "status": "Active"
     },
     {
-      "id": "job_a4f741",
-      "slug": "senior-product-manager-sap-fico-zoominfo-chennai-a4f741",
-      "title": "Senior Product Manager - SAP FICO",
-      "company": {
-        "id": "zoominfo",
-        "name": "ZoomInfo",
-        "logo": null,
-        "domain": "zoominfo.com"
-      },
-      "location": {
-        "city": "Chennai",
-        "country": "India"
-      },
-      "workMode": "Onsite",
-      "employmentType": "Full Time",
-      "experienceLevel": "Senior Product Manager",
-      "experienceMin": 10,
-      "experienceMax": null,
-      "domain": [
-        "SaaS",
-        "Fintech",
-        "Enterprise"
-      ],
-      "skills": [
-        "Go-to-Market",
-        "API",
-        "Platform",
-        "Data",
-        "B2B",
-        "Agile"
-      ],
-      "tags": [
-        "SaaS",
-        "Fintech",
-        "Enterprise",
-        "Senior Product Manager",
-        "Onsite",
-        "Go-to-Market",
-        "API",
-        "Platform"
-      ],
-      "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.\n\nRole Description:\n\nOwn the strategy, roadmap, architecture, and delivery of the SAP S/4HANA Finance platform, with prima ry responsibility for Record-to-Report (RTR), Procure-to-Pay (PTP), General Ledger, Accounts Payable, Asset Accounting, Banking, and Financial Reporting. Partner with Finance, Accounting, Procurement, Engineering, and Enterprise Technology teams to deliver scalable, compliant, and efficient solutions. Serve as a senior product and solution leader who translates business priorities into technology outcomes while advancing AI-enabled Finance capabilities.",
-      "responsibilities": [
-        "Own the SAP Finance product vision, roadmap, backlog, prioritization, and investment recommen dations across RTR and PTP.",
-        "Lead requirements, process design, solution architecture, and delivery for SAP S/4HANA Finance, including GL, AP, Asset Accounting, Banking, financial close, reporting, and PTP capabilities.",
-        "Design and support Asset Accounting processes, including asset acquisition, capitalization, transfers, retirement/disposal, depreciation, impairment, and integration with the General Ledger.",
-        "Define current- and future-state architecture, identify portfolio gaps and overlaps, and establish scalable platform and integration strategies.",
-        "Lead integrations between SAP and enterprise applications, including Thomson Reuters OneSource Tax, using APIs, middleware, data flows, extensions, and appropriate monitoring.",
-        "Partner with GPOs, Finance leaders, Engineering, vendors, and implementation partners to drive delivery quality, issue resolution, governance, and operational stability.",
-        "Lead agile delivery teams, manage dependencies and risks, and ensure effective testing, deployment, documentation, and support.",
-        "Identify and implement AI and automation opportunities such as exception management, reconcilia tions, payment operations, Finance insights, and root-cause analysis, with appropriate human review, controls, security, and auditability.",
-        "Present roadmaps, solution options, risks, and investment proposals to executive stakeholders.",
-        "Stay current on SAP, Finance, integration, automation, and SaaS transformation trends and champion best-in-class solutions."
-      ],
-      "requirements": [
-        "Bachelor’s or Master’s degree in Computer Science, Software Engineering, Finance, Accounting, or a related field.",
-        "10+ years of experience architecting and delivering SAP Finance solutions, including 5+ years with SAP S/4HANA.",
-        "Deep experience with SAP FI, including GL, AP, Asset Accounting, Banking, Financial Reporting, financial close, and RTR/PTP processes.",
-        "Hands-on experience with Asset Accounting configuration and end-to-end processes, including acquisition, capitalization, depreciation, transfers, retirement, impairment, and financial integration.",
-        "Experience with Thomson Reuters OneSource Tax integration with SAP, including tax determination, transaction data flows, tax posting, field mappings, and issue resolution.",
-        "Experience defining enterprise architecture, business capability maps, current-to-future-state roadmaps, and integration strategies.",
-        "Proven experience leading agile teams, managing product backlogs, partnering with business stake holders, and overseeing vendors or implementation partners.",
-        "Strong executive communication, solution design, troubleshooting, governance, and Finance controls experience.",
-        "Demonstrated ability to identify practical AI, automation, or data-driven opportunities that improve Finance productivity and quality.",
-        "SAP Certification in Finance or a related SAP discipline.",
-        "Experience with Accounts Receivable, SAP BRIM, FICA, Revenue Accounting and Reporting (RAR), or subscription-based Finance processes.",
-        "Experience in high-tech, SaaS, software, or Finance transformation programs."
-      ],
-      "preferred": [],
-      "salary": null,
-      "source": "Greenhouse · ZoomInfo",
-      "applyUrl": "https://www.zoominfo.com/careers?gh_jid=8733078002",
-      "postedAt": "2026-09-05",
-      "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-12-08",
-      "status": "Active"
-    },
-    {
       "id": "job_aeae06",
       "slug": "senior-product-manager-sap-fico-zoominfo-bengaluru-aeae06",
       "title": "Senior Product Manager - SAP FICO",
@@ -133247,6 +133328,84 @@
       "salary": null,
       "source": "Greenhouse · ZoomInfo",
       "applyUrl": "https://www.zoominfo.com/careers?gh_jid=8725957002",
+      "postedAt": "2026-09-05",
+      "firstSeenAt": "2026-09-13",
+      "lastSeenAt": "2026-12-08",
+      "status": "Active"
+    },
+    {
+      "id": "job_a4f741",
+      "slug": "senior-product-manager-sap-fico-zoominfo-chennai-a4f741",
+      "title": "Senior Product Manager - SAP FICO",
+      "company": {
+        "id": "zoominfo",
+        "name": "ZoomInfo",
+        "logo": null,
+        "domain": "zoominfo.com"
+      },
+      "location": {
+        "city": "Chennai",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 10,
+      "experienceMax": null,
+      "domain": [
+        "SaaS",
+        "Fintech",
+        "Enterprise"
+      ],
+      "skills": [
+        "Go-to-Market",
+        "API",
+        "Platform",
+        "Data",
+        "B2B",
+        "Agile"
+      ],
+      "tags": [
+        "SaaS",
+        "Fintech",
+        "Enterprise",
+        "Senior Product Manager",
+        "Onsite",
+        "Go-to-Market",
+        "API",
+        "Platform"
+      ],
+      "description": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.\n\nRole Description:\n\nOwn the strategy, roadmap, architecture, and delivery of the SAP S/4HANA Finance platform, with prima ry responsibility for Record-to-Report (RTR), Procure-to-Pay (PTP), General Ledger, Accounts Payable, Asset Accounting, Banking, and Financial Reporting. Partner with Finance, Accounting, Procurement, Engineering, and Enterprise Technology teams to deliver scalable, compliant, and efficient solutions. Serve as a senior product and solution leader who translates business priorities into technology outcomes while advancing AI-enabled Finance capabilities.",
+      "responsibilities": [
+        "Own the SAP Finance product vision, roadmap, backlog, prioritization, and investment recommen dations across RTR and PTP.",
+        "Lead requirements, process design, solution architecture, and delivery for SAP S/4HANA Finance, including GL, AP, Asset Accounting, Banking, financial close, reporting, and PTP capabilities.",
+        "Design and support Asset Accounting processes, including asset acquisition, capitalization, transfers, retirement/disposal, depreciation, impairment, and integration with the General Ledger.",
+        "Define current- and future-state architecture, identify portfolio gaps and overlaps, and establish scalable platform and integration strategies.",
+        "Lead integrations between SAP and enterprise applications, including Thomson Reuters OneSource Tax, using APIs, middleware, data flows, extensions, and appropriate monitoring.",
+        "Partner with GPOs, Finance leaders, Engineering, vendors, and implementation partners to drive delivery quality, issue resolution, governance, and operational stability.",
+        "Lead agile delivery teams, manage dependencies and risks, and ensure effective testing, deployment, documentation, and support.",
+        "Identify and implement AI and automation opportunities such as exception management, reconcilia tions, payment operations, Finance insights, and root-cause analysis, with appropriate human review, controls, security, and auditability.",
+        "Present roadmaps, solution options, risks, and investment proposals to executive stakeholders.",
+        "Stay current on SAP, Finance, integration, automation, and SaaS transformation trends and champion best-in-class solutions."
+      ],
+      "requirements": [
+        "Bachelor’s or Master’s degree in Computer Science, Software Engineering, Finance, Accounting, or a related field.",
+        "10+ years of experience architecting and delivering SAP Finance solutions, including 5+ years with SAP S/4HANA.",
+        "Deep experience with SAP FI, including GL, AP, Asset Accounting, Banking, Financial Reporting, financial close, and RTR/PTP processes.",
+        "Hands-on experience with Asset Accounting configuration and end-to-end processes, including acquisition, capitalization, depreciation, transfers, retirement, impairment, and financial integration.",
+        "Experience with Thomson Reuters OneSource Tax integration with SAP, including tax determination, transaction data flows, tax posting, field mappings, and issue resolution.",
+        "Experience defining enterprise architecture, business capability maps, current-to-future-state roadmaps, and integration strategies.",
+        "Proven experience leading agile teams, managing product backlogs, partnering with business stake holders, and overseeing vendors or implementation partners.",
+        "Strong executive communication, solution design, troubleshooting, governance, and Finance controls experience.",
+        "Demonstrated ability to identify practical AI, automation, or data-driven opportunities that improve Finance productivity and quality.",
+        "SAP Certification in Finance or a related SAP discipline.",
+        "Experience with Accounts Receivable, SAP BRIM, FICA, Revenue Accounting and Reporting (RAR), or subscription-based Finance processes.",
+        "Experience in high-tech, SaaS, software, or Finance transformation programs."
+      ],
+      "preferred": [],
+      "salary": null,
+      "source": "Greenhouse · ZoomInfo",
+      "applyUrl": "https://www.zoominfo.com/careers?gh_jid=8733078002",
       "postedAt": "2026-09-05",
       "firstSeenAt": "2026-09-13",
       "lastSeenAt": "2026-12-08",
@@ -133713,8 +133872,8 @@
       "applyUrl": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Senior-Product-Manager-II_R0076068",
       "postedAt": "2026-08-17",
       "firstSeenAt": "2026-09-13",
-      "lastSeenAt": "2026-11-28",
-      "status": "Expired"
+      "lastSeenAt": "2026-12-08",
+      "status": "Active"
     },
     {
       "id": "job_a4e18a",
@@ -144660,8 +144819,8 @@
       "companySize": "5000+",
       "description": "Salesforce is a saas company hiring product managers in India.",
       "locations": [
-        "Hyderabad",
-        "India"
+        "India",
+        "Hyderabad"
       ]
     },
     {
@@ -147432,8 +147591,8 @@
       "companySize": "1000-5000",
       "description": "ZoomInfo is a saas company hiring product managers in India.",
       "locations": [
-        "Chennai",
-        "Bengaluru"
+        "Bengaluru",
+        "Chennai"
       ]
     },
     {
