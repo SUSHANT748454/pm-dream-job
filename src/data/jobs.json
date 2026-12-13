@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:41:13.060Z",
+  "generatedAt": "2026-12-13T19:40:03.481Z",
   "jobs": [
     {
       "id": "job_8c0c19",
@@ -12994,8 +12994,8 @@
       "experienceMax": null,
       "domain": [
         "Fintech",
-        "AI",
-        "Healthcare"
+        "Consumer",
+        "AI"
       ],
       "skills": [
         "A/B Testing",
@@ -13011,15 +13011,15 @@
       ],
       "tags": [
         "Fintech",
+        "Consumer",
         "AI",
-        "Healthcare",
         "Senior Product Manager",
         "Onsite",
         "A/B Testing",
         "Experimentation",
         "API"
       ],
-      "description": "The Company\n\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement",
+      "description": "The Company\n\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards.  Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement",
       "responsibilities": [
         "Uses data to build insights on product or platform requirements consistent with the shared vision for the product.",
         "Gathers insights from the customer experience and customer needs to input to product requirements",
@@ -13045,8 +13045,8 @@
       ],
       "preferred": [],
       "salary": null,
-      "source": "LinkedIn",
-      "applyUrl": "https://in.linkedin.com/jobs/view/sr-product-manager-at-paypal-4500257787",
+      "source": "Workday · PayPal",
+      "applyUrl": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Bangalore-Karnataka-India/Sr-Product-Manager_R0139178-1",
       "postedAt": "2026-12-09",
       "firstSeenAt": "2026-12-13",
       "lastSeenAt": "2026-12-13",
@@ -45134,9 +45134,9 @@
       "experienceMin": 18,
       "experienceMax": null,
       "domain": [
-        "AI",
         "Healthcare",
-        "Fintech"
+        "AI",
+        "Enterprise"
       ],
       "skills": [
         "SQL",
@@ -45150,9 +45150,9 @@
         "Scrum"
       ],
       "tags": [
-        "AI",
         "Healthcare",
-        "Fintech",
+        "AI",
+        "Enterprise",
         "Director",
         "Onsite",
         "SQL",
@@ -45190,8 +45190,8 @@
       ],
       "preferred": [],
       "salary": null,
-      "source": "LinkedIn",
-      "applyUrl": "https://in.linkedin.com/jobs/view/senior-it-manager-product-owner-ai-ops-at-medtronic-4459306452",
+      "source": "Workday · Medtronic",
+      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Nanakramguda-Hyderabad-India/Senior-IT-Manager---I-O-and-AI_R75088-2",
       "postedAt": "2026-11-30",
       "firstSeenAt": "2026-12-08",
       "lastSeenAt": "2026-12-13",
@@ -133683,41 +133683,50 @@
       "experienceMin": null,
       "experienceMax": null,
       "domain": [
-        "Fintech"
+        "Fintech",
+        "Enterprise",
+        "Ecommerce"
       ],
       "skills": [
+        "SQL",
+        "Growth",
+        "API",
         "Platform",
+        "Data",
         "Payments",
-        "Agile"
+        "Agile",
+        "Scrum"
       ],
       "tags": [
         "Fintech",
+        "Enterprise",
+        "Ecommerce",
         "Lead Product Manager",
         "Onsite",
-        "Platform",
-        "Payments",
-        "Agile"
+        "SQL",
+        "Growth",
+        "API"
       ],
-      "description": "Our Purpose\n\nMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.\n\nTitle And Summary\n\nLead Product Manager- Technical\n\nOverview\n\nMastercard Send is at the cornerstone of our vision of a World Beyond Cash. Our services facilitate the secure delivery of funds between senders and receivers, typically within seconds. We support multiple use cases – person-to-person, business to business, disbursements, remittances and merchant payments. With our technology and expertise we are making sending money safe, simple and fast.\n\nThe Lead Product Manager",
+      "description": "Our Purpose\n\nMastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we’re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.\n\nTitle and Summary\n\nLead Product Manager- Technical\n\nLead Product Manager",
       "responsibilities": [
-        "Mastercard Send, will lead initiatives and partners with cross-functional global stakeholders (Product, Operations & Technology, Service Management and Regional Mastercard Send Product Managers) to ensure that Mastercard offers competitive and innovative solutions to solve real market problems.",
-        "Manages the development of operational processes and procedures including process for new market deployments, customer implementations and platform management",
-        "Provides ongoing management and documentation of system / platform descriptions and functionality to ensure consistent usage",
-        "Have you ever managed services that touch multiple products on a global scale?",
-        "Are you motivated to be a part of driving a world beyond cash?",
-        "Do you have experience in developing products and services and partnering with cross-functional stakeholders globally?",
-        "Role",
-        "Leads the development and management of platform capabilities for Send auth, clearing and billing. In particular support programs related to Send transaction, managing the product lifecycle including product design, creation of business and functional requirements, documentation, training, project management, and on-going product development",
-        "Consult as a Product Knowledge Leader for Send, Clearing & Bllling to effectively identify needs, recommend solutions, define requirements and develop / deliver the right products to solve market problems",
-        "Partner closely with regional leads, customers and internal stakeholders to develop and maintain the development roadmap to guide future investment and ensure strategic alignment",
-        "Define the necessary capabilities, prioritize delivery and write business requirements in order to deliver the Send platform",
-        "Work closely with a cross-functional team to lead product development efforts that cross between waterfall and agile workflow, identify synergies, propose the most efficient solutions, and resolve issues in a timely and cost effective manner"
+        "Technical",
+        "Overview:",
+        "Who is Mastercard?",
+        "Mastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that benefits everyone, everywhere by making transactions safe, simple, smart, and accessible. Using secure data and networks, partnerships and passion, our innovations and solutions help individuals, financial institutions, governments, and businesses realize their greatest potential.",
+        "Our decency quotient, or DQ, drives our culture and everything we do inside and outside of our company. With connections across more than 210 countries and territories, we are building a sustainable world that unlocks priceless possibilities for all.",
+        "Job Description Summary",
+        "Providing Innovative, Secure, and Reliable Switching Solutions is the lifeblood of Mastercard Core Products, we are currently seeking a passionate, collaborative, and experienced Lead, Product Manager Technical to join the Switching Solutions Team.",
+        "Are you a collaborator capable of communicating effectively with Business and IT stakeholders across all organizational levels?",
+        "Are you an innovator who embraces, adopts, and studies the latest technology to solve challenging business problems?",
+        "Are you a leader who inspires the team to think “out of the box” and effectively communicates across all levels of the organization?",
+        "If this describes you, Mastercard wants to talk to you about joining our Squad.",
+        "Overview"
       ],
       "requirements": [],
       "preferred": [],
       "salary": null,
-      "source": "LinkedIn",
-      "applyUrl": "https://in.linkedin.com/jobs/view/lead-product-manager-technical-at-mastercard-4459982242",
+      "source": "Workday · Mastercard",
+      "applyUrl": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Lead-Product-Manager--Technical_R-291502",
       "postedAt": "2026-09-08",
       "firstSeenAt": "2026-09-13",
       "lastSeenAt": "2026-12-13",
@@ -134579,7 +134588,7 @@
         "id": "ebay",
         "name": "eBay",
         "logo": null,
-        "domain": "ebayinc.com"
+        "domain": "ebay.com"
       },
       "location": {
         "city": "Bengaluru",
@@ -134592,8 +134601,8 @@
       "experienceMax": null,
       "domain": [
         "Ecommerce",
-        "Fintech",
-        "AI"
+        "Consumer",
+        "Fintech"
       ],
       "skills": [
         "Analytics",
@@ -134609,15 +134618,15 @@
       ],
       "tags": [
         "Ecommerce",
+        "Consumer",
         "Fintech",
-        "AI",
         "Senior Product Manager",
         "Onsite",
         "Analytics",
         "Growth",
         "Platform"
       ],
-      "description": "At eBay, we're more than a global ecommerce leader — we’re changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We’re committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts.\n\nOur customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work — every day. We're in this together, sustaining the future of our customers, our company, and our planet.\n\nJoin a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all.\n\nLocation: India\n\nAt eBay, we're more than a global eCommerce leader — we’re changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We’re committed to pushing boundaries and leaving our mark as we reinvent the future of eCommerce for enthusiasts.\n\nOur customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work — every day. We're in this together, sustaining the future of our customers, our company, and our planet.\n\nJoin a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all.\n\nWithin the risk & Compliance team our vision is “Deliver intuitive risk,",
+      "description": "At eBay, we're more than a global ecommerce leader — we’re changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We’re committed to pushing boundaries and leaving our mark as we reinvent the future of ecommerce for enthusiasts.\n\nOur customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work — every day. We're in this together, sustaining the future of our customers, our company, and our planet.\n\nJoin a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all.\n\nLocation\n\n: India\n\nAt eBay, we're more than a global eCommerce leader — we’re changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. We’re committed to pushing boundaries and leaving our mark as we reinvent the future of eCommerce for enthusiasts.\n\nOur customers are our compass, authenticity thrives, bold ideas are welcome, and everyone can bring their unique selves to work — every day. We're in this together, sustaining the future of our customers, our company, and our planet.\n\nJoin a team of passionate thinkers, innovators, and dreamers — and help us connect people and build communities to create economic opportunity for all.\n\nWithin the risk & Compliance team our vision is “Deliver intuitive risk,",
       "responsibilities": [
         "Create Product Vision & Strategy. Lead the comprehensive vision and end-to-end execution of Risk Platform",
         "Develop a compelling and iterative roadmap and launch plan that supports Risk business needs",
@@ -134635,8 +134644,8 @@
       ],
       "preferred": [],
       "salary": null,
-      "source": "LinkedIn",
-      "applyUrl": "https://in.linkedin.com/jobs/view/senior-product-manager-ii-at-ebay-4452251899",
+      "source": "Workday · eBay",
+      "applyUrl": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Senior-Product-Manager-II_R0076068",
       "postedAt": "2026-08-17",
       "firstSeenAt": "2026-09-13",
       "lastSeenAt": "2026-12-13",
