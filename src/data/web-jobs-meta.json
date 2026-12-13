@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-10T15:32:37.870Z",
-  "total": 1413,
+  "fetchedAt": "2026-12-13T14:38:16.936Z",
+  "total": 1417,
   "sources": [
     {
       "id": "linkedin",
       "label": "LinkedIn",
       "status": "ok",
       "fetched": 300,
-      "kept": 229,
-      "lastSuccessAt": "2026-12-10T15:33:47.201Z"
+      "kept": 198,
+      "lastSuccessAt": "2026-12-13T14:39:36.569Z"
     },
     {
       "id": "naukri",
       "label": "Naukri",
       "status": "ok",
       "fetched": 250,
-      "kept": 244,
-      "lastSuccessAt": "2026-12-10T15:34:49.886Z"
+      "kept": 249,
+      "lastSuccessAt": "2026-12-13T14:40:54.046Z"
     },
     {
       "id": "indeed",
       "label": "Indeed",
       "status": "ok",
       "fetched": 250,
-      "kept": 125,
-      "lastSuccessAt": "2026-12-10T15:35:08.165Z"
+      "kept": 146,
+      "lastSuccessAt": "2026-12-13T14:41:12.834Z"
     },
     {
       "id": "foundit",
