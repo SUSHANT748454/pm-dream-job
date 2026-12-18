@@ -1,6 +1,197 @@
 {
-  "generatedAt": "2026-12-18T03:26:30.070Z",
+  "generatedAt": "2026-12-18T10:54:53.204Z",
   "jobs": [
+    {
+      "id": "job_ee920b",
+      "slug": "product-management-ai-product-paytm-delhi-ncr-ee920b",
+      "title": "Product Management - AI Product",
+      "company": {
+        "id": "paytm",
+        "name": "Paytm",
+        "logo": null,
+        "domain": "paytm.com"
+      },
+      "location": {
+        "city": "Delhi NCR",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Product Manager",
+      "experienceMin": null,
+      "experienceMax": null,
+      "domain": [
+        "Fintech",
+        "Consumer",
+        "AI"
+      ],
+      "skills": [
+        "Data",
+        "Mobile",
+        "Payments"
+      ],
+      "tags": [
+        "Fintech",
+        "Consumer",
+        "AI",
+        "Product Manager",
+        "Onsite",
+        "Data",
+        "Mobile",
+        "Payments"
+      ],
+      "description": "About Us: Paytm is India’s leading mobile payments and financial services distribution company. A pioneer of the mobile QR payments revolution, Paytm builds technology that enables small businesses and consumers to participate in the digital economy. Our mission is to serve half a billion Indians and bring them into the mainstream economy through technology.   About the role:  ● PMs at Paytm use LLMs and agents in their daily work, including research, PRDs, analysis and launch communication. ● You will use AI coding tools and agents as your default way of working. ● You will build working",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Paytm",
+      "applyUrl": "https://jobs.lever.co/paytm/a1579930-8f2d-4046-bc7c-067a97ca8d11",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "status": "Active"
+    },
+    {
+      "id": "job_2d113d",
+      "slug": "senior-product-manager-zscaler-bengaluru-2d113d",
+      "title": "Senior Product Manager",
+      "company": {
+        "id": "zscaler",
+        "name": "Zscaler",
+        "logo": null,
+        "domain": "zscaler.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": null,
+      "experienceMax": null,
+      "domain": [
+        "Enterprise",
+        "SaaS",
+        "AI"
+      ],
+      "skills": [
+        "Product Strategy",
+        "Growth",
+        "Pricing",
+        "API",
+        "Platform",
+        "Data",
+        "Agile"
+      ],
+      "tags": [
+        "Enterprise",
+        "SaaS",
+        "AI",
+        "Senior Product Manager",
+        "Onsite",
+        "Product Strategy",
+        "Growth",
+        "Pricing"
+      ],
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform.\n\nWe believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.\n\nRole\n\nWe are looking for a Senior Product Manager to join our team. This is a hybrid role, reporting to the Senior Director WW Field PM in the Data Security Product Organization department.\n\nAs a key member of the Data Security Product Organization, you will focus on growing and sustaining core business revenue across the APJ region, with a special emphasis on our AI-powered data security product lines.\n\nYou will partner closely",
+      "responsibilities": [
+        "Drive the sales strategy and execution for the Data Security product suite specifically for our APJ customer base, assisting with opportunities to demonstrate technical superiority and business value",
+        "Partner with Product Management leadership to translate field insights into product strategy & roadmap by leading competitive analysis, win/loss reviews, customer commitment tracking, pricing planning, and pipeline and churn analysis across the DLP, DSPM, and AI portfolio",
+        "Enable and educate the broader Zscaler field team to effectively position and sell Data Security solutions within their accounts",
+        "Work with support leadership to provide timely assistance to large customers in event of escalations and deployment of Zscaler services",
+        "Provide clear, concise, and data-driven updates on deal status, pipeline health, business performance, and key risks to Sales and Product leadership, enabling informed decision-making"
+      ],
+      "requirements": [
+        "You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.",
+        "You act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. True ownership involves leveraging dynamic range: the ability to navigate seamlessly between high-level strategy and hands-on execution.",
+        "You are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.",
+        "You are a high-trust collaborator. You are ambitious for the team, not just yourself. You embrace our challenge culture by giving and receiving ongoing feedback—knowing that candor delivered with clarity and respect is the truest form of teamwork and the fastest way to earn trust.",
+        "You are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose.",
+        "Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain",
+        "Proven professional experience in a technical, customer-facing role such as a Sales Engineer, Solution Architect, or Product Manager",
+        "Deep expertise in Data Security technologies like Cloud DLP, Inline DLP, CASB, Email/Endpoint DLP, DSPM, AISPM, SSPM, and securing AI agents",
+        "Deep understanding of SWG, ZTNA, proxies, firewalls, VPN, Secure Browser, and authentication/identity protocols such as SAML and SCIM",
+        "Subject matter expertise in infrastructure deployment within a major public cloud environment (AWS, Azure, or GCP), with the ability to thrive in a fast-paced setting using modern project management tools to track engagement and activity",
+        "What Will Make You Stand Out (Preferred",
+        "Proven track record of designing, scaling, or securing Generative AI infrastructure and cloud security platforms, with hands-on experience in automated Data Security Posture Management (DSPM), AI-driven data detection, and AI runtime protection"
+      ],
+      "preferred": [],
+      "salary": null,
+      "source": "Greenhouse · Zscaler",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5122174007",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "status": "Active"
+    },
+    {
+      "id": "job_86c454",
+      "slug": "staff-product-manager-continuous-deployment-gitlab-bengaluru-86c454",
+      "title": "Staff Product Manager - Continuous Deployment",
+      "company": {
+        "id": "gitlab",
+        "name": "GitLab",
+        "logo": null,
+        "domain": "gitlab.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Lead Product Manager",
+      "experienceMin": null,
+      "experienceMax": null,
+      "domain": [
+        "SaaS",
+        "Enterprise",
+        "AI"
+      ],
+      "skills": [
+        "Analytics",
+        "Growth",
+        "Platform",
+        "Data",
+        "Compliance"
+      ],
+      "tags": [
+        "SaaS",
+        "Enterprise",
+        "AI",
+        "Lead Product Manager",
+        "Onsite",
+        "Analytics",
+        "Growth",
+        "Platform"
+      ],
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\nFortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Staff Product Manager on GitLab's Continuous Deployment team, you'll own the roadmap for a set of enterprise",
+      "responsibilities": [
+        "Set priorities for your area within the broader roadmap, which includes AI agent deployment governance, compliance controls for highly regulated industries, Kubernetes and container deployments, and platform analytics and reporting.",
+        "Use conversations with customers, field teams, and analysts, along with competitive research, to decide which delivery problems to tackle next.",
+        "Partner with Engineering, UX, Product Design, and Quality to define customer problems, weigh technical trade-offs, and guide development and testing through release.",
+        "Work with product teams across GitLab to connect continuous integration, release, deployment, and environment workflows so customers can move from build to production without losing visibility or control.",
+        "Work with Sales, Customer Success, Support, and Field teams to identify what's blocking adoption, turn those findings into requirements and release plans, and discuss the roadmap with customers.",
+        "Define and track success metrics, test new workflow ideas before committing to them, and use customer feedback and product usage data to decide what to improve next."
+      ],
+      "requirements": [
+        "Experience owning a roadmap for a complex business-to-business software-as-a-service product or developer platform, leading launches with engineering and design, and measuring the results.",
+        "Deep experience with continuous integration and continuous delivery systems and deployment tooling, including improving pipeline reliability, performance, and usability at enterprise scale.",
+        "The technical fluency to weigh trade-offs with engineers on deployment architecture, Kubernetes, AI-assisted workflows, and platform integrations.",
+        "An understanding of how developers, platform engineers, DevOps engineers, engineering leaders, and release managers evaluate and adopt delivery tools.",
+        "The ability to bring together customer feedback, usage data, and market research, make decisions with incomplete information, and take responsibility for the results."
+      ],
+      "preferred": [],
+      "salary": null,
+      "source": "Greenhouse · GitLab",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8982507002",
+      "postedAt": "2026-12-18",
+      "firstSeenAt": "2026-12-18",
+      "lastSeenAt": "2026-12-18",
+      "status": "Active"
+    },
     {
       "id": "job_b952d0",
       "slug": "product-management-lending-product-experience-4-7-yrs-paytm-bengaluru-b952d0",
@@ -6624,8 +6815,8 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
       "postedAt": "2026-12-14",
       "firstSeenAt": "2026-12-14",
-      "lastSeenAt": "2026-12-17",
-      "status": "Expired"
+      "lastSeenAt": "2026-12-18",
+      "status": "Active"
     },
     {
       "id": "job_c306a8",
@@ -131714,6 +131905,19 @@
       ]
     },
     {
+      "id": "gitlab",
+      "name": "GitLab",
+      "logo": null,
+      "domain": "gitlab.com",
+      "website": "https://gitlab.com",
+      "industry": "Developer Tools",
+      "companySize": "1000-5000",
+      "description": "GitLab is a developer tools company hiring product managers in India.",
+      "locations": [
+        "Bengaluru"
+      ]
+    },
+    {
       "id": "glance",
       "name": "Glance",
       "logo": null,
@@ -135682,8 +135886,8 @@
       "companySize": "5000+",
       "description": "Paytm is a fintech company hiring product managers in India.",
       "locations": [
-        "Bengaluru",
-        "Delhi NCR"
+        "Delhi NCR",
+        "Bengaluru"
       ]
     },
     {
@@ -136949,6 +137153,7 @@
       "companySize": "5000+",
       "description": "Salesforce is a saas company hiring product managers in India.",
       "locations": [
+        "Hyderabad",
         "India"
       ]
     },
@@ -139795,6 +140000,19 @@
       "description": null,
       "locations": [
         "Chennai"
+      ]
+    },
+    {
+      "id": "zscaler",
+      "name": "Zscaler",
+      "logo": null,
+      "domain": "zscaler.com",
+      "website": "https://zscaler.com",
+      "industry": "Security",
+      "companySize": "5000+",
+      "description": "Zscaler is a security company hiring product managers in India.",
+      "locations": [
+        "Bengaluru"
       ]
     },
     {
