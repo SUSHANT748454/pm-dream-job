@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:23:02.190Z",
+  "generatedAt": "2026-12-21T12:31:24.405Z",
   "jobs": [
     {
       "id": "job_3c4ea1",
@@ -26236,7 +26236,7 @@
         "id": "razorpay",
         "name": "Razorpay",
         "logo": null,
-        "domain": "bit.ly"
+        "domain": "razorpay.com"
       },
       "location": {
         "city": "Bengaluru",
@@ -26244,11 +26244,13 @@
       },
       "workMode": "Onsite",
       "employmentType": "Full Time",
-      "experienceLevel": "Product Manager",
-      "experienceMin": null,
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 4,
       "experienceMax": null,
       "domain": [
-        "Fintech"
+        "Fintech",
+        "SaaS",
+        "Ecommerce"
       ],
       "skills": [
         "Go-to-Market",
@@ -26257,40 +26259,40 @@
         "Data",
         "Payments",
         "Fraud",
-        "Onboarding"
+        "Onboarding",
+        "Retention",
+        "Compliance"
       ],
       "tags": [
         "Fintech",
-        "Product Manager",
+        "SaaS",
+        "Ecommerce",
+        "Senior Product Manager",
         "Onsite",
         "Go-to-Market",
         "API",
-        "Platform",
-        "Data"
+        "Platform"
       ],
       "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\n\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\n\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\n\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\n\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\n\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like",
       "responsibilities": [
-        "Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.",
-        "Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact.",
-        "Conceptualize new solutions: Product Conceptualization with a problem first, data-driven, and test & iterate approach. Ensures conceptualization from a platform and a long-term view. Ensures value-based prioritization of product initiatives.",
-        "Build products: Collaborate with Engineering and ecosystem players to build products that customers love. Produce high-quality product specifications and effectively prioritize and manage the scope of each product launch to deliver products and features on time.",
-        "Launch products: Draft and execute a go-to-market plan in conjunction with Product Marketing. Be the internal and external authority and advocate for your given area of focus.",
-        "Ecosystem collaboration: Self-starter to collaborate closely with ecosystem players to co-build products that don’t exist.",
-        "Mandatory"
+        "We're building an end-to-end payments ecosystem for a million Indian merchants — spanning hardware, payment infrastructure, and merchant lifecycle management. The focus is simple:",
+        "get every merchant onboarded, every device live, and every transaction working reliably.",
+        "From QR and card devices to UPI and card processing, we're solving the complexities of manufacturing, certification, distribution, installation, payment reliability, and merchant engagement.",
+        "Powered by Omnistack, our integrated payments infrastructure, we're also leveraging AI to proactively predict device failures, prevent merchant churn, and make support smarter.",
+        "The goal: Make digital payments seamless, reliable, and habitual for India's offline merchants.",
+        "Own the strategy, annual roadmap and fortnightly sprints for storefront integrations, with clear targets for activation, time to first transaction and payment success rate.",
+        "Build plugins, APIs and onboarding flows that take a merchant from sign-up to live payments with minimal effort.",
+        "Meet merchants and developers regularly, and combine their feedback with funnel and support data to prioritise problems.",
+        "Write clear product specifications, manage scope and ship on time with Engineering and Design.",
+        "Co-build solutions with storefront platforms and ecosystem partners.",
+        "Partner with Risk, Compliance, Operations and Support to ship reliable, compliant onboarding.",
+        "Plan and execute go-to-market with Product Marketing and Sales."
       ],
-      "requirements": [
-        "You understand technology, but love customer-first & business-first thinking.",
-        "You are comfortable working hands-on in a fast-paced start-up environment.",
-        "You are curious about metrics, execution processes, macro trends.",
-        "Problem-solving and detail orientation come naturally to you.",
-        "You have an analytical and data-driven approach in day-to-day work. Energetic self-starter with the ability to work independently in a fast-paced environment.",
-        "Razorpay believes in and follows an equal employment opportunity policy that doesn't discriminate on gender, religion, sexual orientation, colour, nationality, age, etc. We welcome interests and applications from all groups and communities across the globe.",
-        "Follow us on LinkedIn & Twitter"
-      ],
+      "requirements": [],
       "preferred": [],
       "salary": null,
-      "source": "LinkedIn",
-      "applyUrl": "https://in.linkedin.com/jobs/view/product-manager-ii-pos-at-razorpay-4500698167",
+      "source": "Greenhouse · Razorpay",
+      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
       "postedAt": "2026-12-10",
       "firstSeenAt": "2026-12-10",
       "lastSeenAt": "2026-12-21",
@@ -128878,8 +128880,8 @@
     },
     {
       "id": "job_d0223a",
-      "slug": "product-manager-i-razorpay-bengaluru-d0223a",
-      "title": "Product Manager I",
+      "slug": "product-manager-ii-razorpay-bengaluru-d0223a",
+      "title": "Product Manager II",
       "company": {
         "id": "razorpay",
         "name": "Razorpay",
@@ -128893,62 +128895,53 @@
       "workMode": "Onsite",
       "employmentType": "Full Time",
       "experienceLevel": "Product Manager",
-      "experienceMin": 2,
-      "experienceMax": 3,
+      "experienceMin": null,
+      "experienceMax": null,
       "domain": [
         "Fintech",
         "SaaS"
       ],
       "skills": [
-        "Analytics",
-        "Growth",
+        "Go-to-Market",
         "API",
         "Platform",
         "Data",
-        "iOS",
         "Payments",
-        "Fraud",
-        "Stakeholder Management"
+        "Fraud"
       ],
       "tags": [
         "Fintech",
         "SaaS",
         "Product Manager",
         "Onsite",
-        "Analytics",
-        "Growth",
+        "Go-to-Market",
         "API",
-        "Platform"
+        "Platform",
+        "Data"
       ],
       "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\n\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\n\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\n\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\n\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\n\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like",
       "responsibilities": [
-        "As a PM1, you will own well-scoped product areas and customer problems within a larger product charter. You’ll work closely with senior PMs, engineering, design, and analytics teams to",
-        "ship high-quality product experiences that improve customer outcomes and business metrics. This role is ideal for builders who are highly execution-oriented, curious about customers, analytical in decision-making, and eager to grow into end-to-end product ownership.",
-        "What You will Do",
-        "Work with senior product leaders to define and execute roadmap priorities",
-        "Deeply understand customer pain points through research, support insights, and product analytics",
-        "Translate business and user problems into product requirements and workflows",
-        "Drive product execution with engineering and design teams",
-        "Define success metrics and analyze feature performance post-launch",
-        "Run experiments and iterate based on user behavior and business impact",
-        "Collaborate with cross-functional teams across operations, growth, support, and marketing",
-        "Contribute to product documentation, PRDs, and launch readiness"
+        "Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.",
+        "Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact.",
+        "Conceptualize new solutions: Product Conceptualization with a problem first, data-driven, and test & iterate approach. Ensures conceptualization from a platform and a long-term view. Ensures value-based prioritization of product initiatives.",
+        "Build products: Collaborate with Engineering and ecosystem players to build products that customers love. Produce high-quality product specifications and effectively prioritize and manage the scope of each product launch to deliver products and features on time.",
+        "Launch products: Draft and execute a go-to-market plan in conjunction with Product Marketing. Be the internal and external authority and advocate for your given area of focus.",
+        "Ecosystem collaboration: Self-starter to collaborate closely with ecosystem players to co-build products that don’t exist.",
+        "Mandatory"
       ],
       "requirements": [
-        "2–3 years of product management experience or equivalent startup/operator experience",
-        "Strong problem-solving and structured thinking abilities",
-        "High ownership and bias toward execution",
-        "Strong communication and stakeholder management skills",
-        "Comfort working with data and product analytics",
-        "Ability to collaborate effectively with engineers and designers",
-        "Curiosity about fintech, AI systems, and platform products",
+        "You understand technology, but love customer-first & business-first thinking.",
+        "You are comfortable working hands-on in a fast-paced start-up environment.",
+        "You are curious about metrics, execution processes, macro trends.",
+        "Problem-solving and detail orientation come naturally to you.",
+        "You have an analytical and data-driven approach in day-to-day work. Energetic self-starter with the ability to work independently in a fast-paced environment.",
         "Razorpay believes in and follows an equal employment opportunity policy that doesn't discriminate on gender, religion, sexual orientation, colour, nationality, age, etc. We welcome interests and applications from all groups and communities across the globe.",
         "Follow us on LinkedIn & Twitter"
       ],
       "preferred": [],
       "salary": null,
       "source": "Greenhouse · Razorpay",
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
+      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
       "postedAt": "2026-09-07",
       "firstSeenAt": "2026-09-10T09:04:56.856Z",
       "lastSeenAt": "2026-12-21",
