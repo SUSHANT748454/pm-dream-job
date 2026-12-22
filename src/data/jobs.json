@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:42:27.903Z",
+  "generatedAt": "2026-12-22T20:39:15.018Z",
   "jobs": [
     {
       "id": "job_c44076",
@@ -138648,53 +138648,57 @@
       "workMode": "Onsite",
       "employmentType": "Full Time",
       "experienceLevel": "Product Manager",
-      "experienceMin": null,
-      "experienceMax": null,
+      "experienceMin": 2,
+      "experienceMax": 4,
       "domain": [
         "Fintech",
         "SaaS"
       ],
       "skills": [
-        "Go-to-Market",
         "API",
         "Platform",
         "Data",
         "Payments",
-        "Fraud"
+        "Fraud",
+        "Onboarding"
       ],
       "tags": [
         "Fintech",
         "SaaS",
         "Product Manager",
         "Onsite",
-        "Go-to-Market",
         "API",
         "Platform",
-        "Data"
+        "Data",
+        "Payments"
       ],
       "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\n\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\n\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\n\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\n\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\n\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like",
       "responsibilities": [
-        "Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.",
-        "Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact.",
-        "Conceptualize new solutions: Product Conceptualization with a problem first, data-driven, and test & iterate approach. Ensures conceptualization from a platform and a long-term view. Ensures value-based prioritization of product initiatives.",
-        "Build products: Collaborate with Engineering and ecosystem players to build products that customers love. Produce high-quality product specifications and effectively prioritize and manage the scope of each product launch to deliver products and features on time.",
-        "Launch products: Draft and execute a go-to-market plan in conjunction with Product Marketing. Be the internal and external authority and advocate for your given area of focus.",
-        "Ecosystem collaboration: Self-starter to collaborate closely with ecosystem players to co-build products that don’t exist.",
-        "Mandatory"
+        "The integration experience",
+        "— from a merchant's first click on \"connect Razorpay\" to their first live transaction, across every storefront platform we support.",
+        "The platform connector layer",
+        "— how our APIs, plugins and apps are built, versioned and kept healthy as storefront platforms ship their own changes.",
+        "Ecosystem partnerships",
+        "— co-building with storefront platforms and app-ecosystem players on products that don't exist yet.",
+        "The merchant-facing surface",
+        "— configuration, onboarding, and post-integration management that determines whether a merchant stays integrated.",
+        "Roles and responsibilities",
+        "Build customer empathy.",
+        "Meet merchants and developers regularly to understand needs first-hand, and stay on top of the customer pulse through secondary insights — both qualitative and quantitative.",
+        "Devise strategy."
       ],
-      "requirements": [
-        "You understand technology, but love customer-first & business-first thinking.",
-        "You are comfortable working hands-on in a fast-paced start-up environment.",
-        "You are curious about metrics, execution processes, macro trends.",
-        "Problem-solving and detail orientation come naturally to you.",
-        "You have an analytical and data-driven approach in day-to-day work. Energetic self-starter with the ability to work independently in a fast-paced environment.",
+      "requirements": [],
+      "preferred": [
+        "Prior experience in payments, banking, lending or another regulated, money-movement domain.",
+        "Experience with commerce platforms or plugin/app ecosystems — Shopify, WooCommerce, Magento, or building developer-facing integrations.",
+        "An entrepreneurial stint or founder experience — we value the ownership that comes with it.",
+        "MBA from a top-tier school (ISB, IIM A/B/C, LK) — preferred, not mandatory.",
         "Razorpay believes in and follows an equal employment opportunity policy that doesn't discriminate on gender, religion, sexual orientation, colour, nationality, age, etc. We welcome interests and applications from all groups and communities across the globe.",
         "Follow us on LinkedIn & Twitter"
       ],
-      "preferred": [],
       "salary": null,
       "source": "Greenhouse · Razorpay",
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759463005",
+      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
       "postedAt": "2026-09-07",
       "firstSeenAt": "2026-09-10T09:04:56.856Z",
       "lastSeenAt": "2026-12-22",
