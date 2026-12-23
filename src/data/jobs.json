@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:15:04.032Z",
+  "generatedAt": "2026-12-23T11:57:37.020Z",
   "jobs": [
     {
       "id": "job_c44076",
@@ -17104,6 +17104,59 @@
       "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749335005",
       "postedAt": "2026-12-16",
       "firstSeenAt": "2026-12-16",
+      "lastSeenAt": "2026-12-23",
+      "status": "Active"
+    },
+    {
+      "id": "job_7a4c04",
+      "slug": "product-manager-ii-ranking-meesho-bengaluru-7a4c04",
+      "title": "Product Manager II - Ranking",
+      "company": {
+        "id": "meesho",
+        "name": "Meesho",
+        "logo": null,
+        "domain": "meesho.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Product Manager",
+      "experienceMin": null,
+      "experienceMax": null,
+      "domain": [
+        "Ecommerce",
+        "Consumer"
+      ],
+      "skills": [
+        "Experimentation",
+        "Analytics",
+        "User Research",
+        "Go-to-Market",
+        "Growth",
+        "Stakeholder Management"
+      ],
+      "tags": [
+        "Ecommerce",
+        "Consumer",
+        "Product Manager",
+        "Onsite",
+        "Experimentation",
+        "Analytics",
+        "User Research",
+        "Go-to-Market"
+      ],
+      "description": "About the Team    Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Meesho",
+      "applyUrl": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9",
+      "postedAt": "2026-12-16",
+      "firstSeenAt": "2026-12-23",
       "lastSeenAt": "2026-12-23",
       "status": "Active"
     },
@@ -129120,31 +129173,46 @@
       "experienceLevel": "Group Product Manager",
       "experienceMin": 8,
       "experienceMax": null,
-      "domain": [],
+      "domain": [
+        "SaaS",
+        "Enterprise",
+        "Fintech"
+      ],
       "skills": [
+        "Product Strategy",
+        "Pricing",
         "Platform",
-        "Data"
+        "Data",
+        "Fraud",
+        "Retention",
+        "Compliance"
       ],
       "tags": [
+        "SaaS",
+        "Enterprise",
+        "Fintech",
         "Group Product Manager",
         "Onsite",
-        "Platform",
-        "Data"
+        "Product Strategy",
+        "Pricing",
+        "Platform"
       ],
-      "description": ". Bachelors degree in Engineering,Computer Science or related discipline",
-      "responsibilities": [],
+      "description": "Recruitment Fraud Alert\n\nWe’ve learned that scammers are impersonating Commvault team members—including HR and leadership—via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number.\n\nWhat to know:",
+      "responsibilities": [
+        "Commvault does not conduct interviews by email or text.",
+        "We will never ask you to submit sensitive documents (including banking information, SSN, etc) before your first day.",
+        "Commvault recruiters may contact prospective candidates through LinkedIn and other professional networking platforms regarding career opportunities. If you are unsure whether a recruiting communication is legitimate, review the profile to ensure they have a badge verifying them as a Commvault employee.",
+        "If you suspect a recruiting scam, please contact us at wwrecruitingteam@commvault.com"
+      ],
       "requirements": [],
-      "preferred": [
-        "Essential Skills Experience",
-        "8+ years of product management experience,with meaningful time in enterprise infrastructure,cybersecurity,cloud platforms,or data resilience (backup / DR/ransomware recovery adjacent domains). ."
-      ],
+      "preferred": [],
       "salary": null,
-      "source": "Naukri",
-      "applyUrl": "https://www.naukri.com/job-listings-principal-product-manager-recovery-orchestration-commvault-systems-india-private-limited-pune-bengaluru-8-to-13-years-281026912281",
+      "source": "Greenhouse · Commvault",
+      "applyUrl": "https://job-boards.greenhouse.io/commvault/jobs/5456259008",
       "postedAt": "2026-10-26",
       "firstSeenAt": "2026-10-26",
-      "lastSeenAt": "2026-12-19",
-      "status": "Expired"
+      "lastSeenAt": "2026-12-23",
+      "status": "Active"
     },
     {
       "id": "job_7b1a35",
@@ -143502,6 +143570,19 @@
       ]
     },
     {
+      "id": "commvault",
+      "name": "Commvault",
+      "logo": null,
+      "domain": "commvault.com",
+      "website": "https://commvault.com",
+      "industry": "Enterprise",
+      "companySize": "1000-5000",
+      "description": "Commvault is a enterprise company hiring product managers in India.",
+      "locations": [
+        "Bengaluru"
+      ]
+    },
+    {
       "id": "concept-pharmaceuticals",
       "name": "Concept Pharmaceuticals",
       "logo": null,
@@ -147629,14 +147710,14 @@
       "id": "meesho",
       "name": "Meesho",
       "logo": null,
-      "domain": "meesho.io",
-      "website": "https://meesho.io",
+      "domain": "meesho.com",
+      "website": "https://meesho.com",
       "industry": "Ecommerce",
       "companySize": "1000-5000",
       "description": "Meesho is a ecommerce company hiring product managers in India.",
       "locations": [
-        "India",
-        "Bengaluru"
+        "Bengaluru",
+        "India"
       ]
     },
     {
