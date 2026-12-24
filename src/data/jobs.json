@@ -1,6 +1,173 @@
 {
-  "generatedAt": "2026-12-24T04:21:20.593Z",
+  "generatedAt": "2026-12-24T12:02:31.274Z",
   "jobs": [
+    {
+      "id": "job_117996",
+      "slug": "product-management-corporate-travel-exp-5-7-yrs-paytm-delhi-ncr-117996",
+      "title": "Product Management - Corporate Travel(Exp : 5-7 yrs)",
+      "company": {
+        "id": "paytm",
+        "name": "Paytm",
+        "logo": null,
+        "domain": "paytm.com"
+      },
+      "location": {
+        "city": "Delhi NCR",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 5,
+      "experienceMax": 6,
+      "domain": [
+        "Fintech",
+        "Consumer",
+        "Enterprise"
+      ],
+      "skills": [
+        "SQL",
+        "Analytics",
+        "Growth",
+        "API",
+        "Platform",
+        "Data",
+        "Mobile",
+        "B2B",
+        "Payments",
+        "Onboarding"
+      ],
+      "tags": [
+        "Fintech",
+        "Consumer",
+        "Enterprise",
+        "Senior Product Manager",
+        "Onsite",
+        "SQL",
+        "Analytics",
+        "Growth"
+      ],
+      "description": "About Us: Paytm is India’s leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Our mission is to serve half a billion Indians and bring them into the mainstream economy with the help of technology.  About Paytm Travel Paytm Travel helps millions of Indians book flights, hotels, trains and buses inside the Paytm app and on paytm.com. We are now building a Corporate Travel portal: a self-serve platform where companies can sign up, set travel",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Paytm",
+      "applyUrl": "https://jobs.lever.co/paytm/ebb76d2d-56a4-44b1-ad2d-861bf926ce49",
+      "postedAt": "2026-12-24",
+      "firstSeenAt": "2026-12-24",
+      "lastSeenAt": "2026-12-24",
+      "status": "Active"
+    },
+    {
+      "id": "job_07a66f",
+      "slug": "product-management-product-manager-experience-2-5-yrs-paytm-delhi-ncr-07a66f",
+      "title": "Product Management - Product Manager | Experience :2 - 5 yrs",
+      "company": {
+        "id": "paytm",
+        "name": "Paytm",
+        "logo": null,
+        "domain": "paytm.com"
+      },
+      "location": {
+        "city": "Delhi NCR",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Product Manager",
+      "experienceMin": null,
+      "experienceMax": null,
+      "domain": [
+        "Fintech",
+        "AI",
+        "Consumer"
+      ],
+      "skills": [
+        "SQL",
+        "Analytics",
+        "Growth",
+        "Platform",
+        "Data",
+        "Mobile",
+        "iOS",
+        "Payments"
+      ],
+      "tags": [
+        "Fintech",
+        "AI",
+        "Consumer",
+        "Product Manager",
+        "Onsite",
+        "SQL",
+        "Analytics",
+        "Growth"
+      ],
+      "description": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Paytm’s mission is to serve half a billion Indians and bring them to the mainstream economy with the help of technology.   About the Team Paytm is building a central data intelligence layer across its businesses. It combines data, ML models and AI agents to tell business teams what is happening, why, and what to do next. About the Role In this role, you will sit",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Paytm",
+      "applyUrl": "https://jobs.lever.co/paytm/54bf71dc-4496-4d3d-a6db-24d7e71f54b9",
+      "postedAt": "2026-12-24",
+      "firstSeenAt": "2026-12-24",
+      "lastSeenAt": "2026-12-24",
+      "status": "Active"
+    },
+    {
+      "id": "job_b09895",
+      "slug": "product-manager-ii-mall-meesho-bengaluru-b09895",
+      "title": "Product Manager II - Mall",
+      "company": {
+        "id": "meesho",
+        "name": "Meesho",
+        "logo": null,
+        "domain": "meesho.com"
+      },
+      "location": {
+        "city": "Bengaluru",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Product Manager",
+      "experienceMin": null,
+      "experienceMax": null,
+      "domain": [
+        "Ecommerce",
+        "Consumer"
+      ],
+      "skills": [
+        "Experimentation",
+        "Analytics",
+        "User Research",
+        "Go-to-Market",
+        "Growth",
+        "Stakeholder Management"
+      ],
+      "tags": [
+        "Ecommerce",
+        "Consumer",
+        "Product Manager",
+        "Onsite",
+        "Experimentation",
+        "Analytics",
+        "User Research",
+        "Go-to-Market"
+      ],
+      "description": "About the Team  Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Lever · Meesho",
+      "applyUrl": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+      "postedAt": "2026-12-24",
+      "firstSeenAt": "2026-12-24",
+      "lastSeenAt": "2026-12-24",
+      "status": "Active"
+    },
     {
       "id": "job_c44076",
       "slug": "rzwna5z0-iam-product-manager-zettamine-labs-pvt-hyderabad-c44076",
@@ -7399,25 +7566,28 @@
       "experienceMax": null,
       "domain": [
         "Fintech",
-        "Consumer",
-        "AI"
+        "AI",
+        "Consumer"
       ],
       "skills": [
+        "Product Strategy",
+        "API",
+        "Platform",
         "Data",
         "Mobile",
         "Payments"
       ],
       "tags": [
         "Fintech",
-        "Consumer",
         "AI",
+        "Consumer",
         "Product Manager",
         "Onsite",
-        "Data",
-        "Mobile",
-        "Payments"
+        "Product Strategy",
+        "API",
+        "Platform"
       ],
-      "description": "About Us: Paytm is India’s leading mobile payments and financial services distribution company. A pioneer of the mobile QR payments revolution, Paytm builds technology that enables small businesses and consumers to participate in the digital economy. Our mission is to serve half a billion Indians and bring them into the mainstream economy through technology.   About the role:  ● PMs at Paytm use LLMs and agents in their daily work, including research, PRDs, analysis and launch communication. ● You will use AI coding tools and agents as your default way of working. ● You will build working",
+      "description": "About Us: Paytm is India’s leading mobile payments and financial services distribution company. A pioneer of the mobile QR payments revolution, Paytm builds technology that enables small businesses and consumers to participate in the digital economy. Our mission is to serve half a billion Indians and bring them into the mainstream economy through technology. About the role At Paytm, we believe the next generation of Product Managers will not just build products with engineering teams; they will increasingly use AI to research, prototype, build, automate and scale products themselves. We are",
       "responsibilities": [],
       "requirements": [],
       "preferred": [],
@@ -17148,7 +17318,7 @@
         "User Research",
         "Go-to-Market"
       ],
-      "description": "About the Team    Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers",
+      "description": "About the Team  Product Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers",
       "responsibilities": [],
       "requirements": [],
       "preferred": [],
@@ -112265,31 +112435,33 @@
       "experienceMax": null,
       "domain": [
         "Enterprise",
-        "SaaS"
+        "SaaS",
+        "Healthcare"
       ],
       "skills": [
+        "Go-to-Market",
         "Growth",
-        "API",
         "Platform",
-        "Data"
+        "Data",
+        "Compliance"
       ],
       "tags": [
         "Enterprise",
         "SaaS",
+        "Healthcare",
         "Product Manager",
         "Onsite",
+        "Go-to-Market",
         "Growth",
-        "API",
-        "Platform",
-        "Data"
+        "Platform"
       ],
-      "description": "Product Management Intern – Identity Resilience",
+      "description": "Product Management Intern – Rubrik Security Cloud Private (RSC-P)",
       "responsibilities": [],
       "requirements": [],
       "preferred": [],
       "salary": null,
       "source": "Greenhouse · Rubrik",
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
       "postedAt": "2026-11-04",
       "firstSeenAt": "2026-11-04",
       "lastSeenAt": "2026-12-24",
@@ -135848,8 +136020,8 @@
       "companySize": "5000+",
       "description": "Paytm is a fintech company hiring product managers in India.",
       "locations": [
-        "Bengaluru",
-        "Delhi NCR"
+        "Delhi NCR",
+        "Bengaluru"
       ]
     },
     {
