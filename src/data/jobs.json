@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:27:59.974Z",
+  "generatedAt": "2026-12-28T13:50:06.677Z",
   "jobs": [
     {
       "id": "job_644732",
@@ -292,6 +292,58 @@
       "salary": null,
       "source": "LinkedIn",
       "applyUrl": "https://in.linkedin.com/jobs/view/product-manager-ii-mall-at-waphire-4506666700",
+      "postedAt": "2026-12-28",
+      "firstSeenAt": "2026-12-28",
+      "lastSeenAt": "2026-12-28",
+      "status": "Active"
+    },
+    {
+      "id": "job_4a1680",
+      "slug": "security-solution-product-manager-office-of-the-ciso-salesforce-hyderabad-4a1680",
+      "title": "Security Solution Product Manager, Office of the CISO",
+      "company": {
+        "id": "salesforce",
+        "name": "Salesforce",
+        "logo": null,
+        "domain": "salesforce.com"
+      },
+      "location": {
+        "city": "Hyderabad",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 6,
+      "experienceMax": null,
+      "domain": [
+        "Enterprise",
+        "SaaS",
+        "AI"
+      ],
+      "skills": [
+        "Pricing",
+        "Platform",
+        "Data",
+        "Compliance"
+      ],
+      "tags": [
+        "Enterprise",
+        "SaaS",
+        "AI",
+        "Senior Product Manager",
+        "Onsite",
+        "Pricing",
+        "Platform",
+        "Data"
+      ],
+      "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\n\nJob Category\n\nProduct\n\nJob Details",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Workday · Salesforce",
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
       "postedAt": "2026-12-28",
       "firstSeenAt": "2026-12-28",
       "lastSeenAt": "2026-12-28",
