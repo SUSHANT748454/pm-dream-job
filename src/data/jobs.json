@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:28:26.615Z",
+  "generatedAt": "2026-12-30T23:38:44.037Z",
   "jobs": [
     {
       "id": "job_1ac9d5",
@@ -52351,7 +52351,7 @@
         "id": "razorpay",
         "name": "Razorpay",
         "logo": null,
-        "domain": "razorpay.com"
+        "domain": "bit.ly"
       },
       "location": {
         "city": "Bengaluru",
@@ -52363,8 +52363,7 @@
       "experienceMin": null,
       "experienceMax": null,
       "domain": [
-        "Fintech",
-        "SaaS"
+        "Fintech"
       ],
       "skills": [
         "Go-to-Market",
@@ -52376,7 +52375,6 @@
       ],
       "tags": [
         "Fintech",
-        "SaaS",
         "Product Manager",
         "Onsite",
         "Go-to-Market",
@@ -52405,8 +52403,8 @@
       ],
       "preferred": [],
       "salary": null,
-      "source": "Greenhouse · Razorpay",
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005",
+      "source": "LinkedIn",
+      "applyUrl": "https://in.linkedin.com/jobs/view/product-manager-ii-payment-methods-at-razorpay-4500699151",
       "postedAt": "2026-12-10",
       "firstSeenAt": "2026-12-10",
       "lastSeenAt": "2026-12-30",
@@ -52420,7 +52418,7 @@
         "id": "razorpay",
         "name": "Razorpay",
         "logo": null,
-        "domain": "razorpay.com"
+        "domain": "bit.ly"
       },
       "location": {
         "city": "Bengaluru",
@@ -52433,8 +52431,8 @@
       "experienceMax": null,
       "domain": [
         "Fintech",
-        "SaaS",
-        "Ecommerce"
+        "Ecommerce",
+        "SaaS"
       ],
       "skills": [
         "Go-to-Market",
@@ -52442,41 +52440,40 @@
         "Platform",
         "Data",
         "Payments",
-        "Fraud",
         "Onboarding",
         "Retention",
         "Compliance"
       ],
       "tags": [
         "Fintech",
-        "SaaS",
         "Ecommerce",
+        "SaaS",
         "Senior Product Manager",
         "Onsite",
         "Go-to-Market",
         "API",
         "Platform"
       ],
-      "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\n\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\n\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\n\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\n\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\n\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like",
+      "description": "About the Role We're building an end-to-end payments ecosystem for a million Indian merchants — spanning hardware, payment infrastructure, and merchant lifecycle management. The focus is simple: get every merchant onboarded, every device live, and every transaction working reliably. From QR and card devices to UPI and card processing, we're solving the complexities of manufacturing, certification, distribution, installation, payment reliability, and merchant engagement. Powered by Omnistack, our integrated payments infrastructure, we're also leveraging AI to proactively predict device",
       "responsibilities": [
-        "We're building an end-to-end payments ecosystem for a million Indian merchants — spanning hardware, payment infrastructure, and merchant lifecycle management. The focus is simple:",
-        "get every merchant onboarded, every device live, and every transaction working reliably.",
-        "From QR and card devices to UPI and card processing, we're solving the complexities of manufacturing, certification, distribution, installation, payment reliability, and merchant engagement.",
-        "Powered by Omnistack, our integrated payments infrastructure, we're also leveraging AI to proactively predict device failures, prevent merchant churn, and make support smarter.",
-        "The goal: Make digital payments seamless, reliable, and habitual for India's offline merchants.",
+        "We're building an end-to-end payments ecosystem for a million Indian merchants — spanning hardware, payment infrastructure, and merchant lifecycle management. The focus is simple: get every merchant onboarded, every device live, and every transaction working reliably. From QR and card devices to UPI and card processing, we're solving the complexities of manufacturing, certification, distribution, installation, payment reliability, and merchant engagement. Powered by Omnistack, our integrated payments infrastructure, we're also leveraging AI to proactively predict device failures, prevent merchant churn, and make support smarter. The goal: Make digital payments seamless, reliable, and habitual for India's offline merchants.",
+        "Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.",
+        "Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact.",
+        "Conceptualize new solutions: Product Conceptualization with a problem first, data-driven, and test & iterate approach. Ensures conceptualization from a platform and a long-term view. Ensures value-based prioritization of product initiatives.",
+        "Build products: Collaborate with Engineering and ecosystem players to build products that customers love. Produce high-quality product specifications and effectively prioritize and manage the scope of each product launch to deliver products and features on time.",
+        "Launch products: Draft and execute a go-to-market plan in conjunction with Product Marketing. Be the internal and external authority and advocate for your given area of focus.",
+        "Ecosystem collaboration: Self-starter to collaborate closely with ecosystem players to co-build products that don’t exist.",
         "Own the strategy, annual roadmap and fortnightly sprints for storefront integrations, with clear targets for activation, time to first transaction and payment success rate.",
         "Build plugins, APIs and onboarding flows that take a merchant from sign-up to live payments with minimal effort.",
         "Meet merchants and developers regularly, and combine their feedback with funnel and support data to prioritise problems.",
         "Write clear product specifications, manage scope and ship on time with Engineering and Design.",
-        "Co-build solutions with storefront platforms and ecosystem partners.",
-        "Partner with Risk, Compliance, Operations and Support to ship reliable, compliant onboarding.",
-        "Plan and execute go-to-market with Product Marketing and Sales."
+        "Co-build solutions with storefront platforms and ecosystem partners."
       ],
       "requirements": [],
       "preferred": [],
       "salary": null,
-      "source": "Greenhouse · Razorpay",
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005",
+      "source": "LinkedIn",
+      "applyUrl": "https://in.linkedin.com/jobs/view/product-manager-ii-pos-at-razorpay-4503683227",
       "postedAt": "2026-12-10",
       "firstSeenAt": "2026-12-10",
       "lastSeenAt": "2026-12-30",
@@ -120388,8 +120385,8 @@
     },
     {
       "id": "job_d0223a",
-      "slug": "product-manager-ii-razorpay-bengaluru-d0223a",
-      "title": "Product Manager II",
+      "slug": "senior-product-manager-razorpay-bengaluru-d0223a",
+      "title": "Senior Product Manager",
       "company": {
         "id": "razorpay",
         "name": "Razorpay",
@@ -120402,58 +120399,68 @@
       },
       "workMode": "Onsite",
       "employmentType": "Full Time",
-      "experienceLevel": "Product Manager",
-      "experienceMin": 2,
-      "experienceMax": 4,
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 6,
+      "experienceMax": null,
       "domain": [
         "Fintech",
         "SaaS"
       ],
       "skills": [
+        "Go-to-Market",
+        "Growth",
+        "Monetization",
         "API",
         "Platform",
         "Data",
         "Payments",
         "Fraud",
-        "Onboarding"
+        "Stakeholder Management"
       ],
       "tags": [
         "Fintech",
         "SaaS",
-        "Product Manager",
+        "Senior Product Manager",
         "Onsite",
-        "API",
-        "Platform",
-        "Data",
-        "Payments"
+        "Go-to-Market",
+        "Growth",
+        "Monetization",
+        "API"
       ],
       "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\n\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\n\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\n\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\n\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\n\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like",
       "responsibilities": [
-        "The integration experience",
-        "— from a merchant's first click on \"connect Razorpay\" to their first live transaction, across every storefront platform we support.",
-        "The platform connector layer",
-        "— how our APIs, plugins and apps are built, versioned and kept healthy as storefront platforms ship their own changes.",
-        "Ecosystem partnerships",
-        "— co-building with storefront platforms and app-ecosystem players on products that don't exist yet.",
-        "The merchant-facing surface",
-        "— configuration, onboarding, and post-integration management that determines whether a merchant stays integrated.",
-        "Roles and responsibilities",
-        "Build customer empathy.",
-        "Meet merchants and developers regularly to understand needs first-hand, and stay on top of the customer pulse through secondary insights — both qualitative and quantitative.",
-        "Devise strategy."
+        "We have a peculiar product culture that enables us to build products that customers love. Customer-centricity, Empowerment, End-to-end ownership, and a culture of celebrating failure that lets us take appropriate risks are the key pillars that enable this.",
+        "We are now building Razorpay's next set of AI-led initiatives for SMBs — think website builders, payment pages, hosting, and a range of new experiments that tie one or more products and features together to drive growth and revenue from our existing SMB base and acquire new SMB customers.",
+        "This is not a traditional PM role. It is an",
+        "SPM + GTM",
+        "role: you will operate as a 0-to-1 builder who owns not just the product but the go-to-market and sales outcome, working alongside a small engineering team of one to two people. You'll run multiple tracks independently, work directly with customers and the market, and navigate ambiguity to find what works.",
+        "Roles and",
+        "Build Customer Empathy:",
+        "Regularly meet and understand SMB customer needs first-hand, and stay on top of the customer pulse through both qualitative and quantitative secondary insights.",
+        "Devise Strategy:",
+        "Define both the long-term strategy and the quarterly roadmap to achieve the product vision and create measurable business impact.",
+        "Conceptualize new solutions:",
+        "Product conceptualization with a problem-first, data-driven, test-and-iterate approach. Ensure conceptualization from a platform and long-term view, with value-based prioritization of initiatives."
       ],
-      "requirements": [],
+      "requirements": [
+        "You understand technology, but love customer-first and business-first thinking.",
+        "You are an energetic self-starter with the ability to work independently in a competitive and fast-paced environment.",
+        "You have a strong product sense and hands-on experience building 0-to-1 products.",
+        "You are comfortable owning GTM and sales outcomes, not just product delivery, and enjoy being close to customers and the market.",
+        "You are comfortable operating in ambiguity, prioritizing ruthlessly, and running multiple tracks at once.",
+        "You are curious about metrics, execution processes, and macro trends, with an analytical and data-driven approach to day-to-day work.",
+        "Problem-solving and detail orientation come naturally to you.",
+        "You have at least 6 years of experience in Product Management, with an overall 8 years of experience."
+      ],
       "preferred": [
-        "Prior experience in payments, banking, lending or another regulated, money-movement domain.",
-        "Experience with commerce platforms or plugin/app ecosystems — Shopify, WooCommerce, Magento, or building developer-facing integrations.",
-        "An entrepreneurial stint or founder experience — we value the ownership that comes with it.",
-        "MBA from a top-tier school (ISB, IIM A/B/C, LK) — preferred, not mandatory.",
+        "Prior experience with AI-led products or agentic builds.",
+        "Prior experience in a growth PM capacity — monetization, adoption, or revenue outcomes.",
         "Razorpay believes in and follows an equal employment opportunity policy that doesn't discriminate on gender, religion, sexual orientation, colour, nationality, age, etc. We welcome interests and applications from all groups and communities across the globe.",
         "Follow us on LinkedIn & Twitter"
       ],
       "salary": null,
       "source": "Greenhouse · Razorpay",
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005",
+      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
       "postedAt": "2026-09-07",
       "firstSeenAt": "2026-09-10T09:04:56.856Z",
       "lastSeenAt": "2026-12-30",
