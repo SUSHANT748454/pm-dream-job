@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:50:19.512Z",
+  "generatedAt": "2026-12-31T21:09:55.484Z",
   "jobs": [
     {
       "id": "job_e615e1",
@@ -3650,6 +3650,57 @@
       "status": "Active"
     },
     {
+      "id": "job_b6b55a",
+      "slug": "security-solution-product-manager-office-of-the-ciso-salesforce-india-b6b55a",
+      "title": "Security Solution Product Manager, Office of the CISO",
+      "company": {
+        "id": "salesforce",
+        "name": "Salesforce",
+        "logo": null,
+        "domain": "salesforce.com"
+      },
+      "location": {
+        "city": "India",
+        "country": "India"
+      },
+      "workMode": "Onsite",
+      "employmentType": "Full Time",
+      "experienceLevel": "Senior Product Manager",
+      "experienceMin": 6,
+      "experienceMax": null,
+      "domain": [
+        "Enterprise",
+        "AI"
+      ],
+      "skills": [
+        "Pricing",
+        "Platform",
+        "Data",
+        "Compliance"
+      ],
+      "tags": [
+        "Enterprise",
+        "AI",
+        "Senior Product Manager",
+        "Onsite",
+        "Pricing",
+        "Platform",
+        "Data",
+        "Compliance"
+      ],
+      "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\n\nJob Category\n\nProduct\n\nJob Details",
+      "responsibilities": [],
+      "requirements": [],
+      "preferred": [],
+      "salary": null,
+      "source": "Indeed",
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
+      "postedAt": "2026-12-28",
+      "firstSeenAt": "2026-12-31",
+      "lastSeenAt": "2026-12-31",
+      "status": "Active"
+    },
+    {
       "id": "job_4a1680",
       "slug": "security-solution-product-manager-office-of-the-ciso-salesforce-hyderabad-4a1680",
       "title": "Security Solution Product Manager, Office of the CISO",
@@ -3698,57 +3749,6 @@
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
       "postedAt": "2026-12-28",
       "firstSeenAt": "2026-12-28",
-      "lastSeenAt": "2026-12-31",
-      "status": "Active"
-    },
-    {
-      "id": "job_b6b55a",
-      "slug": "security-solution-product-manager-office-of-the-ciso-salesforce-india-b6b55a",
-      "title": "Security Solution Product Manager, Office of the CISO",
-      "company": {
-        "id": "salesforce",
-        "name": "Salesforce",
-        "logo": null,
-        "domain": "salesforce.com"
-      },
-      "location": {
-        "city": "India",
-        "country": "India"
-      },
-      "workMode": "Onsite",
-      "employmentType": "Full Time",
-      "experienceLevel": "Senior Product Manager",
-      "experienceMin": 6,
-      "experienceMax": null,
-      "domain": [
-        "Enterprise",
-        "AI"
-      ],
-      "skills": [
-        "Pricing",
-        "Platform",
-        "Data",
-        "Compliance"
-      ],
-      "tags": [
-        "Enterprise",
-        "AI",
-        "Senior Product Manager",
-        "Onsite",
-        "Pricing",
-        "Platform",
-        "Data",
-        "Compliance"
-      ],
-      "description": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts.\n\nJob Category\n\nProduct\n\nJob Details",
-      "responsibilities": [],
-      "requirements": [],
-      "preferred": [],
-      "salary": null,
-      "source": "Indeed",
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
-      "postedAt": "2026-12-28",
-      "firstSeenAt": "2026-12-31",
       "lastSeenAt": "2026-12-31",
       "status": "Active"
     },
@@ -124274,61 +124274,63 @@
       "experienceMax": null,
       "domain": [
         "Fintech",
-        "SaaS",
-        "AI"
+        "SaaS"
       ],
       "skills": [
-        "Experimentation",
-        "SQL",
-        "Analytics",
         "Go-to-Market",
         "Growth",
         "Monetization",
         "API",
         "Platform",
         "Data",
-        "Payments"
+        "Payments",
+        "Fraud",
+        "Stakeholder Management"
       ],
       "tags": [
         "Fintech",
         "SaaS",
-        "AI",
         "Senior Product Manager",
         "Onsite",
-        "Experimentation",
-        "SQL",
-        "Analytics"
+        "Go-to-Market",
+        "Growth",
+        "Monetization",
+        "API"
       ],
       "description": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution.\n\nRazorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow.\n\nFrom building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with ecosystem partners - including banks, networks, regulators - we are pioneering industry-first solutions that are shaping the next era of fintech\n\nAcross India, Singapore and Malaysia, our products span everything from seamless checkouts to payroll automation - powering a fintech ecosystem that’s redefining how money moves across Asia.\n\nToday, that ecosystem supports everyone from early-stage startups to some of India’s largest enterprises, enabling them to accept, process, and disburse payments at scale while expanding into new ways of managing money more efficiently.\n\nOur scale speaks volumes: Razorpay processes $180+ billion in annualized transactions, powering leading businesses like",
       "responsibilities": [
-        "As a Growth PM at Razorpay, you will play a pivotal role in driving the adoption, activation, retention, and monetization of our products. You’ll combine customer empathy with analytical rigor and a deep understanding of product levers to accelerate user and revenue growth across the lifecycle.",
-        "The charter:",
-        "Own activation, retention, and monetization for Razorpay's SME merchant base. Work shoulder-to-shoulder with Growth business counterparts and DEPA (Design, Engineering, Product Analytics) partners.",
-        "What we need:",
-        "Data-native PM — you think in funnels, cohorts, and experiments before PRDs. You write SQL, build dashboards, and catch insights nobody asked you to find.",
-        "Hands-on with AI agents — you've actually built something with LLMs, not just read about them. Prompt engineering is table stakes.",
-        "Entrepreneur DNA — you've tried building something of your own (a startup, a side project, a 0→1 product) or you're a seasoned Growth PM who's operated across the full acquisition-to-revenue loop.",
-        "Business-grade judgment — you hold your own in revenue conversations, understand unit economics, and translate growth levers into P&L impact.",
-        "This is not a feature PM role.",
-        "There's no stable roadmap someone hands you. You define problems, find levers, ship fast, and measure what matters.",
-        "Build Customer Empathy: PMs have to regularly meet and understand customer needs first-hand as well as stay on top of the customer pulse via secondary insights - both qualitative and quantitative.",
-        "Devise Strategy: Define both long-term strategy and quarterly roadmap to achieve the product vision and create impact."
+        "We have a peculiar product culture that enables us to build products that customers love. Customer-centricity, Empowerment, End-to-end ownership, and a culture of celebrating failure that lets us take appropriate risks are the key pillars that enable this.",
+        "We are now building Razorpay's next set of AI-led initiatives for SMBs — think website builders, payment pages, hosting, and a range of new experiments that tie one or more products and features together to drive growth and revenue from our existing SMB base and acquire new SMB customers.",
+        "This is not a traditional PM role. It is an",
+        "SPM + GTM",
+        "role: you will operate as a 0-to-1 builder who owns not just the product but the go-to-market and sales outcome, working alongside a small engineering team of one to two people. You'll run multiple tracks independently, work directly with customers and the market, and navigate ambiguity to find what works.",
+        "Roles and",
+        "Build Customer Empathy:",
+        "Regularly meet and understand SMB customer needs first-hand, and stay on top of the customer pulse through both qualitative and quantitative secondary insights.",
+        "Devise Strategy:",
+        "Define both the long-term strategy and the quarterly roadmap to achieve the product vision and create measurable business impact.",
+        "Conceptualize new solutions:",
+        "Product conceptualization with a problem-first, data-driven, test-and-iterate approach. Ensure conceptualization from a platform and long-term view, with value-based prioritization of initiatives."
       ],
       "requirements": [
-        "You are obsessed with users but grounded in business and data.",
-        "You have 6+ years of experience in product management with at least 2 years focused on growth or PLG initiatives.",
-        "You're hands-on, hungry, and thrive in fast-paced environments.",
-        "You have a strong command over product analytics and experimentation frameworks.",
-        "You understand technology deeply enough to work well with engineers, but your core superpower is thinking from a customer-first and business-first lens.",
-        "You think in systems, love solving root problems, and approach prioritization through impact and effort.",
-        "You’re structured in thinking, biased for action, and love taking ownership end-to-end.",
+        "You understand technology, but love customer-first and business-first thinking.",
+        "You are an energetic self-starter with the ability to work independently in a competitive and fast-paced environment.",
+        "You have a strong product sense and hands-on experience building 0-to-1 products.",
+        "You are comfortable owning GTM and sales outcomes, not just product delivery, and enjoy being close to customers and the market.",
+        "You are comfortable operating in ambiguity, prioritizing ruthlessly, and running multiple tracks at once.",
+        "You are curious about metrics, execution processes, and macro trends, with an analytical and data-driven approach to day-to-day work.",
+        "Problem-solving and detail orientation come naturally to you.",
+        "You have at least 6 years of experience in Product Management, with an overall 8 years of experience."
+      ],
+      "preferred": [
+        "Prior experience with AI-led products or agentic builds.",
+        "Prior experience in a growth PM capacity — monetization, adoption, or revenue outcomes.",
         "Razorpay believes in and follows an equal employment opportunity policy that doesn't discriminate on gender, religion, sexual orientation, colour, nationality, age, etc. We welcome interests and applications from all groups and communities across the globe.",
         "Follow us on LinkedIn & Twitter"
       ],
-      "preferred": [],
       "salary": null,
       "source": "Greenhouse · Razorpay",
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
       "postedAt": "2026-09-07",
       "firstSeenAt": "2026-09-10T09:04:56.856Z",
       "lastSeenAt": "2026-12-31",
@@ -136146,8 +136148,8 @@
       "companySize": "5000+",
       "description": "Salesforce is a saas company hiring product managers in India.",
       "locations": [
-        "Hyderabad",
-        "India"
+        "India",
+        "Hyderabad"
       ]
     },
     {
